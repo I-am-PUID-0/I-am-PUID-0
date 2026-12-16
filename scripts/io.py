@@ -119,7 +119,6 @@ def atomic_write(root: Path, outputs: dict[str, str | bytes]) -> int:
                 stream.write(data)
                 stream.flush()
                 os.fsync(stream.fileno())
-            os.chmod(temporary, 0o644)
             staged.append((Path(temporary), target))
         for temporary, target in staged:
             os.replace(temporary, target)

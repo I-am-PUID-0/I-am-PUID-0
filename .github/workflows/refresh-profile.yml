@@ -18,13 +18,15 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
-    if: github.actor != 'github-actions[bot]'
+    if: github.actor != 'github-actions[bot]' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: '3.12'
@@ -55,6 +57,8 @@ jobs:
           retention-days: 7
       - name: Commit only changed generated files on the default branch
         if: github.ref_name == github.event.repository.default_branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           git add -- README.md assets data
           if git diff --cached --quiet; then exit 0; fi
@@ -62,4 +66,13 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'chore(profile): refresh public dashboard [skip ci]'
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          python - <<'PY'
+          import base64
+          import os
+          import subprocess
+          token = os.environ.pop("GITHUB_TOKEN")
+          credentials = base64.b64encode(("x-access-token:" + token).encode()).decode()
+          os.environ.update(GIT_CONFIG_COUNT="1", GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",
+                            GIT_CONFIG_VALUE_0="AUTHORIZATION: basic " + credentials)
+          subprocess.run(["git", "push", "origin", "HEAD:" + os.environ["GITHUB_REF_NAME"]], check=True)
+          PY

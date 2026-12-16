@@ -34,8 +34,9 @@ update both `refresh.cron` and the schedule in
 [refresh-profile.yml](../.github/workflows/refresh-profile.yml). The default is
 `17 */6 * * *` (UTC). GitHub may delay scheduled jobs and may disable schedules in
 inactive public repositories; manual dispatch can restart collection. Schedule
-and dispatch use the default branch. Development-branch refreshes upload preview
-artifacts but never automatically commit or publish the profile.
+and dispatch use the default branch. Refresh jobs are restricted to that branch,
+including manual dispatch. Development branches use read-only validation and
+local previews.
 
 ## Credentials
 

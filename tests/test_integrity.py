@@ -53,6 +53,9 @@ class ConfigurationTests(unittest.TestCase):
         self.assertNotIn("README.md", paths)
         self.assertFalse(any(path.startswith(("data/", "assets/")) for path in paths))
         self.assertIn("github-actions[bot]", workflow["jobs"]["refresh"]["if"])
+        self.assertIn("github.ref == format('refs/heads/{0}', github.event.repository.default_branch)", workflow["jobs"]["refresh"]["if"])
+        checkout = workflow["jobs"]["refresh"]["steps"][0]
+        self.assertEqual(checkout["with"]["persist-credentials"], "false")
         commit = workflow["jobs"]["refresh"]["steps"][-1]
         self.assertIn("default_branch", commit["if"])
         self.assertIn("git add -- README.md assets data", commit["run"])
@@ -85,6 +88,8 @@ class OutputTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             self.assertEqual(atomic_write(root, {"README.md": "hello"}), 1)
+            self.assertEqual((root / "README.md").stat().st_mode & 0o077, 0,
+                             "local generated files must remain private to their owner")
             self.assertEqual(atomic_write(root, {"README.md": "hello"}), 0)
             (root / "assets").symlink_to(root, target_is_directory=True)
             with self.assertRaises(ValueError):
