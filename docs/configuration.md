@@ -1,0 +1,74 @@
+# Configuration
+
+Edit [config.yaml](../config.yaml), then run refresh, tests, and validate in the
+project development container. Adding a project normally needs only a registry
+entry; no new renderer is required.
+
+| Setting | Meaning |
+| --- | --- |
+| `profile` | Public account name, documentation, Sponsors, and verified Discord links |
+| `projects` | Ordered explicit allowlist of active projects; ownership is preserved |
+| `legacy_projects` | Archived context, excluded from totals unless deliberately configured |
+| `slug` | Unique lower-case asset filename identifier |
+| `display_name`, `description`, `role` | Reviewed copy, independent of changing repository descriptions |
+| `featured`, `flagship` | Card visibility and DUMB emphasis |
+| `include_in_metrics` | Whether this repository contributes to project aggregates |
+| `upstream`, `upstream_name`, `attribution` | Explicit fork attribution; do not infer original authorship |
+| `related_to` | Frontend/flagship relationship |
+| `docker_repository` | Optional public Docker Hub counter |
+| `successor`, `relationship`, `relationship_source` | Evidence-backed legacy successor, not invented code ancestry |
+| `refresh` | Timeout, bounded retries, page cap, and cron mirror |
+| `history` | Daily retention and optional timestamped-star reconstruction |
+| `releases` | Prerelease inclusion and feed length |
+| `animation` | Enabled state and cycle duration (8–120 seconds) |
+| `themes` | Six-digit hexadecimal dark/light palette values |
+| `sections` | Overview, projects, releases, activity, history, support, footer visibility |
+| `screenshot` | Optional mirrored public example dashboard and provenance |
+
+Repository entries require `repository`, `slug`, `display_name`, `role`, and
+`description`. Registry order controls card order. An external-owner repository
+is explicitly supported; dmbdb remains attributed to `nicocapalbo`.
+
+GitHub schedules are static workflow metadata: when changing refresh frequency,
+update both `refresh.cron` and the schedule in
+[refresh-profile.yml](../.github/workflows/refresh-profile.yml). The default is
+`17 */6 * * *` (UTC). GitHub may delay scheduled jobs and may disable schedules in
+inactive public repositories; manual dispatch can restart collection. Schedule
+and dispatch use the default branch. Development-branch refreshes upload preview
+artifacts but never automatically commit or publish the profile.
+
+## Credentials
+
+Actions uses its built-in `GITHUB_TOKEN`; no personal token is required. It can
+read public repositories and write only this profile repository. The validation
+workflow has read-only permissions and exposes no token to pull-request code.
+
+Locally, an optional `GITHUB_TOKEN` or `GH_TOKEN` increases REST rate limits and
+enables authenticated public-only GraphQL commit history. Never put a token in
+configuration, generated JSON, an image, shell history, or Git. If you elect to
+use a separate token, use public read access only (classic `public_repo` is
+broader than needed; avoid private `repo` scope). No additional token is needed
+for Actions writes. Cross-repository GraphQL permissions may vary for the
+built-in token: optional activity degrades visibly rather than requiring a PAT.
+
+## Historical coverage
+
+Keep at least 366 days of snapshots for 365-day comparisons (default 400). A
+new installation does not have past daily Docker counts. Timestamped stargazers
+can provide a separately identified reconstruction, subject to page limits and
+remaining-stargazer bias. Preserve the history file across refreshes. Delete or
+edit recorded history only as a deliberate operator action, not to repair an
+API outage.
+
+## Screenshot changes
+
+Only the reviewed public DUMB documentation showcase path is accepted. Replacing
+it with a private deployment URL is intentionally unsupported. If public docs
+change their screenshot content, visually review it before accepting the new
+asset. Unavailable images keep the last known bytes and a stale provenance flag.
+
+Calculated portfolio coverage and 7/30/90/365-day comparisons are exposed in
+[data/summary.json](../data/summary.json). A null comparison means an adequate
+observed baseline or fresh current value does not exist. These are net observed
+counter changes, not a claim that every new star or every departed stargazer has
+been recovered. Card sparklines label reconstructed retained stars separately.

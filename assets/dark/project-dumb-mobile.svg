@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="342" viewBox="0 0 480 342" role="img" aria-labelledby="title desc">
+<title id="title">DUMB: Creator and maintainer. Distributed Unlimited Media Bridge. One control plane for a self-hosted media stack.</title><desc id="desc">DUMB: stars, forks, releases, and recent development.</desc>
+<style>
+text{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;fill:#E6EDF3}
+.muted{fill:#8B949E}.cyan{fill:#00D4FF}.green{fill:#39D353}.amber{fill:#D29922}
+.trace{fill:none;stroke:#30363D;stroke-width:1.2}.wire{fill:none;stroke:#00D4FF;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.label{letter-spacing:1.7px}.small{font-size:11px}.body{font-size:13px}
+.signal{stroke-dasharray:45 2000;animation:travel 14.0s linear infinite}.pulse{animation:pulse 14.0s ease-in-out infinite}.reveal{animation:reveal 14.0s ease-in-out infinite}
+@keyframes travel{0%,8%{stroke-dashoffset:100;opacity:0}10%{stroke-dashoffset:0;opacity:1}60%{stroke-dashoffset:-1500;opacity:1}68%,100%{stroke-dashoffset:-1500;opacity:0}}
+@keyframes pulse{0%,25%,100%{opacity:.35}40%,72%{opacity:1}}
+@keyframes reveal{0%,38%,100%{opacity:.72}48%,84%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.signal,.pulse,.reveal{animation:none!important}.signal{display:none}}
+
+</style><rect x=".5" y=".5" width="479" height="341" rx="12" fill="#0D1117" stroke="#30363D"/>
+<path d="M 1 35 v 272" stroke="#00D4FF" stroke-width="3"/><text x="26" y="29" font-size="9" class="cyan label" >02 / FLAGSHIP</text><text x="26" y="66" font-size="31" class="" font-weight="650" letter-spacing="-.9">DUMB</text><text x="26" y="92" font-size="15" class="muted" >Creator and maintainer</text><text x="26" y="125" font-size="15" class="muted" >Distributed Unlimited Media Bridge. One</text><text x="26" y="147" font-size="15" class="muted" >control plane for a self-hosted media stack.</text><text x="26" y="219" font-size="25" class="" font-weight="600">532</text><text x="26" y="240" font-size="15" class="muted label" >STARS</text><text x="166" y="219" font-size="25" class="" font-weight="600">34</text><text x="166" y="240" font-size="15" class="muted label" >FORKS</text><text x="306" y="219" font-size="25" class="" font-weight="600">198.5k</text><text x="306" y="240" font-size="15" class="muted label" >PULLS</text><text x="454" y="29" font-size="13" class="muted" text-anchor="end">Python</text><text x="26" y="297" font-size="12" class="muted label" >STABLE RELEASE</text><text x="26" y="316" font-size="15" class="" >2.26.0</text><text x="454" y="316" font-size="12" class="muted" text-anchor="end">2026-12-12</text><text x="26" y="329" font-size="8" class="muted" >Distributed Unlimited Media Bridge</text><text x="454" y="92" font-size="9" class="green" text-anchor="end">LAST CI / SUCCESS</text>
+</svg>

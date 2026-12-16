@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I-am-PUID-0 · Profile preview</title>
+<style>
+:root{color-scheme:dark;--bg:#0d1117;--surface:#161b22;--border:#30363d;--text:#e6edf3;--muted:#8b949e;--link:#58a6ff}
+:root[data-theme="light"]{color-scheme:light;--bg:#fff;--surface:#f6f8fa;--border:#d0d7de;--text:#1f2328;--muted:#57606a;--link:#0969da}
+*{box-sizing:border-box}body{margin:0;background:var(--surface);color:var(--text);font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.toolbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:12px 24px;background:var(--bg);border-bottom:1px solid var(--border)}
+.toolbar strong{margin-right:auto;font:12px ui-monospace,monospace;letter-spacing:.4px}.toolbar span{font-size:11px;color:var(--muted)}
+button{border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--text);padding:6px 12px;font:12px inherit;cursor:pointer}button[aria-pressed="true"]{border-color:var(--link);color:var(--link)}
+main{width:min(100% - 40px,964px);margin:28px auto;padding:32px;background:var(--bg);border:1px solid var(--border);border-radius:8px;transition:width .2s}main.mobile{width:390px;max-width:100%;padding:16px}
+picture{display:block;width:100%;margin:20px 0 10px}picture img{display:block;width:100%;height:auto}h2{font-size:20px;font-weight:600;margin:30px 0 18px;padding-bottom:8px;border-bottom:1px solid var(--border)}p{margin:12px 0 16px}a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:8px 12px;border:1px solid var(--border);text-align:left;white-space:nowrap}tr:nth-child(2n){background:var(--surface)}code{background:var(--surface);padding:2px 4px;border-radius:4px}main>p:last-child{font-size:10px;color:var(--muted)}.preview-note{text-align:center;color:var(--muted);font-size:11px;margin:16px 0 30px}
+@media(max-width:600px){.toolbar{padding:10px}.toolbar strong{width:100%}main{width:100%;padding:16px;border:0;margin:0;border-radius:0}.toolbar span{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="toolbar" aria-label="Preview controls"><strong>PROFILE / RENDER REVIEW</strong><span>Local only · GitHub-native assets</span><button id="dark" aria-pressed="true">Dark</button><button id="light" aria-pressed="false">Light</button><button id="desktop" aria-pressed="true">Desktop</button><button id="mobile" aria-pressed="false">Mobile</button><button id="motion" aria-pressed="false">Pause motion</button></nav>
+<main id="profile">{{body}}</main>
+<p class="preview-note">Preview approximates GitHub Markdown. The public profile uses only Markdown, picture sources, and self-contained SVG.</p>
+<script>
+const profile=document.getElementById('profile');let theme='dark',mobile=false,paused=false;
+const pictures=[...document.querySelectorAll('picture')];
+let revision=0;const blobs=new Set();
+function update(){
+  const current=++revision;document.documentElement.dataset.theme=theme;profile.classList.toggle('mobile',mobile);
+  for(const blob of blobs)URL.revokeObjectURL(blob);blobs.clear();
+  for(const picture of pictures){
+    const img=picture.querySelector('img');const original=img.dataset.original||(img.dataset.original=img.getAttribute('src'));
+    const target=original.replace(/assets\/(dark|light)\//,`assets/${theme}/`).replace(/dashboard-(dark|light)\.webp$/,`dashboard-${theme}.webp`).replace(/(-mobile)?\.svg$/,mobile?'-mobile.svg':'.svg');
+    picture.querySelectorAll('source').forEach(s=>s.srcset=target);img.src=target;
+    if(paused&&target.endsWith('.svg'))fetch(target).then(r=>r.text()).then(svg=>{
+      if(current!==revision)return;svg=svg.replace('</style>','.signal,.pulse,.reveal{animation:none!important}.signal{display:none}</style>');
+      const blob=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));blobs.add(blob);picture.querySelectorAll('source').forEach(s=>s.srcset=blob);img.src=blob;
+    }).catch(()=>{});
+  }
+  for(const value of ['dark','light'])document.getElementById(value).setAttribute('aria-pressed',String(theme===value));
+  document.getElementById('desktop').setAttribute('aria-pressed',String(!mobile));document.getElementById('mobile').setAttribute('aria-pressed',String(mobile));document.getElementById('motion').setAttribute('aria-pressed',String(paused));
+}
+for(const value of ['dark','light'])document.getElementById(value).onclick=()=>{theme=value;update();};document.getElementById('desktop').onclick=()=>{mobile=false;update();};document.getElementById('mobile').onclick=()=>{mobile=true;update();};document.getElementById('motion').onclick=()=>{paused=!paused;update();};update();
+</script>
+</body>
+</html>

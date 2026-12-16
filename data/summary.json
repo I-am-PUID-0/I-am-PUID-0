@@ -1,0 +1,1751 @@
+{
+  "active_projects": 4,
+  "coverage": {
+    "active_projects": {
+      "complete": true,
+      "covered": 4,
+      "expected": 4
+    },
+    "docker_pulls": {
+      "complete": true,
+      "covered": 3,
+      "expected": 3,
+      "stale": 0
+    },
+    "forks": {
+      "complete": true,
+      "covered": 4,
+      "expected": 4,
+      "stale": 0
+    },
+    "releases_30d": {
+      "complete": true,
+      "covered": 4,
+      "expected": 4
+    },
+    "stars": {
+      "complete": true,
+      "covered": 4,
+      "expected": 4,
+      "stale": 0
+    },
+    "unique_contributors": {
+      "complete": true,
+      "covered": 4,
+      "expected": 4
+    }
+  },
+  "deltas": {
+    "30": {
+      "contributor_count": null,
+      "docker_pulls": null,
+      "forks": null,
+      "release_count": null,
+      "stars": null
+    },
+    "365": {
+      "contributor_count": null,
+      "docker_pulls": null,
+      "forks": null,
+      "release_count": null,
+      "stars": null
+    },
+    "7": {
+      "contributor_count": null,
+      "docker_pulls": null,
+      "forks": null,
+      "release_count": null,
+      "stars": null
+    },
+    "90": {
+      "contributor_count": null,
+      "docker_pulls": null,
+      "forks": null,
+      "release_count": null,
+      "stars": null
+    }
+  },
+  "docker_pulls": 435769,
+  "forks": 42,
+  "public_commits": 1833,
+  "releases_30d": 8,
+  "schema_version": 1,
+  "star_sparklines": {
+    "I-am-PUID-0/DUMB": [
+      {
+        "date": "2025-11-11",
+        "source": "reconstructed-retained",
+        "stars": 76
+      },
+      {
+        "date": "2025-11-13",
+        "source": "reconstructed-retained",
+        "stars": 77
+      },
+      {
+        "date": "2025-11-16",
+        "source": "reconstructed-retained",
+        "stars": 79
+      },
+      {
+        "date": "2025-11-19",
+        "source": "reconstructed-retained",
+        "stars": 80
+      },
+      {
+        "date": "2025-11-20",
+        "source": "reconstructed-retained",
+        "stars": 81
+      },
+      {
+        "date": "2025-11-21",
+        "source": "reconstructed-retained",
+        "stars": 82
+      },
+      {
+        "date": "2025-11-23",
+        "source": "reconstructed-retained",
+        "stars": 87
+      },
+      {
+        "date": "2025-11-24",
+        "source": "reconstructed-retained",
+        "stars": 89
+      },
+      {
+        "date": "2025-11-26",
+        "source": "reconstructed-retained",
+        "stars": 92
+      },
+      {
+        "date": "2025-11-27",
+        "source": "reconstructed-retained",
+        "stars": 93
+      },
+      {
+        "date": "2025-11-28",
+        "source": "reconstructed-retained",
+        "stars": 95
+      },
+      {
+        "date": "2025-11-30",
+        "source": "reconstructed-retained",
+        "stars": 96
+      },
+      {
+        "date": "2025-12-01",
+        "source": "reconstructed-retained",
+        "stars": 98
+      },
+      {
+        "date": "2025-12-08",
+        "source": "reconstructed-retained",
+        "stars": 103
+      },
+      {
+        "date": "2025-12-10",
+        "source": "reconstructed-retained",
+        "stars": 106
+      },
+      {
+        "date": "2025-12-13",
+        "source": "reconstructed-retained",
+        "stars": 107
+      },
+      {
+        "date": "2025-12-16",
+        "source": "reconstructed-retained",
+        "stars": 108
+      },
+      {
+        "date": "2025-12-17",
+        "source": "reconstructed-retained",
+        "stars": 109
+      },
+      {
+        "date": "2025-12-18",
+        "source": "reconstructed-retained",
+        "stars": 110
+      },
+      {
+        "date": "2025-12-20",
+        "source": "reconstructed-retained",
+        "stars": 112
+      },
+      {
+        "date": "2025-12-22",
+        "source": "reconstructed-retained",
+        "stars": 114
+      },
+      {
+        "date": "2025-12-23",
+        "source": "reconstructed-retained",
+        "stars": 116
+      },
+      {
+        "date": "2025-12-24",
+        "source": "reconstructed-retained",
+        "stars": 117
+      },
+      {
+        "date": "2025-12-25",
+        "source": "reconstructed-retained",
+        "stars": 120
+      },
+      {
+        "date": "2025-12-30",
+        "source": "reconstructed-retained",
+        "stars": 122
+      },
+      {
+        "date": "2026-01-03",
+        "source": "reconstructed-retained",
+        "stars": 123
+      },
+      {
+        "date": "2026-01-05",
+        "source": "reconstructed-retained",
+        "stars": 124
+      },
+      {
+        "date": "2026-01-07",
+        "source": "reconstructed-retained",
+        "stars": 125
+      },
+      {
+        "date": "2026-01-08",
+        "source": "reconstructed-retained",
+        "stars": 134
+      },
+      {
+        "date": "2026-01-09",
+        "source": "reconstructed-retained",
+        "stars": 140
+      },
+      {
+        "date": "2026-01-10",
+        "source": "reconstructed-retained",
+        "stars": 145
+      },
+      {
+        "date": "2026-01-11",
+        "source": "reconstructed-retained",
+        "stars": 150
+      },
+      {
+        "date": "2026-01-13",
+        "source": "reconstructed-retained",
+        "stars": 154
+      },
+      {
+        "date": "2026-01-14",
+        "source": "reconstructed-retained",
+        "stars": 156
+      },
+      {
+        "date": "2026-01-16",
+        "source": "reconstructed-retained",
+        "stars": 157
+      },
+      {
+        "date": "2026-01-17",
+        "source": "reconstructed-retained",
+        "stars": 158
+      },
+      {
+        "date": "2026-01-18",
+        "source": "reconstructed-retained",
+        "stars": 160
+      },
+      {
+        "date": "2026-01-19",
+        "source": "reconstructed-retained",
+        "stars": 161
+      },
+      {
+        "date": "2026-01-22",
+        "source": "reconstructed-retained",
+        "stars": 162
+      },
+      {
+        "date": "2026-01-23",
+        "source": "reconstructed-retained",
+        "stars": 163
+      },
+      {
+        "date": "2026-01-26",
+        "source": "reconstructed-retained",
+        "stars": 164
+      },
+      {
+        "date": "2026-01-28",
+        "source": "reconstructed-retained",
+        "stars": 167
+      },
+      {
+        "date": "2026-01-31",
+        "source": "reconstructed-retained",
+        "stars": 169
+      },
+      {
+        "date": "2026-02-01",
+        "source": "reconstructed-retained",
+        "stars": 170
+      },
+      {
+        "date": "2026-02-03",
+        "source": "reconstructed-retained",
+        "stars": 175
+      },
+      {
+        "date": "2026-02-04",
+        "source": "reconstructed-retained",
+        "stars": 177
+      },
+      {
+        "date": "2026-02-05",
+        "source": "reconstructed-retained",
+        "stars": 179
+      },
+      {
+        "date": "2026-02-07",
+        "source": "reconstructed-retained",
+        "stars": 180
+      },
+      {
+        "date": "2026-02-09",
+        "source": "reconstructed-retained",
+        "stars": 182
+      },
+      {
+        "date": "2026-02-10",
+        "source": "reconstructed-retained",
+        "stars": 184
+      },
+      {
+        "date": "2026-02-11",
+        "source": "reconstructed-retained",
+        "stars": 187
+      },
+      {
+        "date": "2026-02-12",
+        "source": "reconstructed-retained",
+        "stars": 188
+      },
+      {
+        "date": "2026-02-15",
+        "source": "reconstructed-retained",
+        "stars": 194
+      },
+      {
+        "date": "2026-02-16",
+        "source": "reconstructed-retained",
+        "stars": 196
+      },
+      {
+        "date": "2026-02-17",
+        "source": "reconstructed-retained",
+        "stars": 198
+      },
+      {
+        "date": "2026-02-18",
+        "source": "reconstructed-retained",
+        "stars": 201
+      },
+      {
+        "date": "2026-02-19",
+        "source": "reconstructed-retained",
+        "stars": 203
+      },
+      {
+        "date": "2026-02-21",
+        "source": "reconstructed-retained",
+        "stars": 205
+      },
+      {
+        "date": "2026-02-22",
+        "source": "reconstructed-retained",
+        "stars": 206
+      },
+      {
+        "date": "2026-02-23",
+        "source": "reconstructed-retained",
+        "stars": 208
+      },
+      {
+        "date": "2026-02-24",
+        "source": "reconstructed-retained",
+        "stars": 210
+      },
+      {
+        "date": "2026-02-25",
+        "source": "reconstructed-retained",
+        "stars": 212
+      },
+      {
+        "date": "2026-02-26",
+        "source": "reconstructed-retained",
+        "stars": 214
+      },
+      {
+        "date": "2026-02-28",
+        "source": "reconstructed-retained",
+        "stars": 215
+      },
+      {
+        "date": "2026-03-02",
+        "source": "reconstructed-retained",
+        "stars": 217
+      },
+      {
+        "date": "2026-03-03",
+        "source": "reconstructed-retained",
+        "stars": 219
+      },
+      {
+        "date": "2026-03-04",
+        "source": "reconstructed-retained",
+        "stars": 222
+      },
+      {
+        "date": "2026-03-05",
+        "source": "reconstructed-retained",
+        "stars": 223
+      },
+      {
+        "date": "2026-03-06",
+        "source": "reconstructed-retained",
+        "stars": 224
+      },
+      {
+        "date": "2026-03-07",
+        "source": "reconstructed-retained",
+        "stars": 225
+      },
+      {
+        "date": "2026-03-08",
+        "source": "reconstructed-retained",
+        "stars": 228
+      },
+      {
+        "date": "2026-03-09",
+        "source": "reconstructed-retained",
+        "stars": 229
+      },
+      {
+        "date": "2026-03-11",
+        "source": "reconstructed-retained",
+        "stars": 230
+      },
+      {
+        "date": "2026-03-13",
+        "source": "reconstructed-retained",
+        "stars": 233
+      },
+      {
+        "date": "2026-03-14",
+        "source": "reconstructed-retained",
+        "stars": 234
+      },
+      {
+        "date": "2026-03-15",
+        "source": "reconstructed-retained",
+        "stars": 235
+      },
+      {
+        "date": "2026-03-16",
+        "source": "reconstructed-retained",
+        "stars": 236
+      },
+      {
+        "date": "2026-03-17",
+        "source": "reconstructed-retained",
+        "stars": 237
+      },
+      {
+        "date": "2026-03-18",
+        "source": "reconstructed-retained",
+        "stars": 238
+      },
+      {
+        "date": "2026-03-19",
+        "source": "reconstructed-retained",
+        "stars": 239
+      },
+      {
+        "date": "2026-03-20",
+        "source": "reconstructed-retained",
+        "stars": 241
+      },
+      {
+        "date": "2026-03-22",
+        "source": "reconstructed-retained",
+        "stars": 243
+      },
+      {
+        "date": "2026-03-23",
+        "source": "reconstructed-retained",
+        "stars": 245
+      },
+      {
+        "date": "2026-03-24",
+        "source": "reconstructed-retained",
+        "stars": 246
+      },
+      {
+        "date": "2026-03-25",
+        "source": "reconstructed-retained",
+        "stars": 253
+      },
+      {
+        "date": "2026-03-26",
+        "source": "reconstructed-retained",
+        "stars": 258
+      },
+      {
+        "date": "2026-03-27",
+        "source": "reconstructed-retained",
+        "stars": 260
+      },
+      {
+        "date": "2026-03-29",
+        "source": "reconstructed-retained",
+        "stars": 263
+      },
+      {
+        "date": "2026-03-31",
+        "source": "reconstructed-retained",
+        "stars": 264
+      },
+      {
+        "date": "2026-04-01",
+        "source": "reconstructed-retained",
+        "stars": 265
+      },
+      {
+        "date": "2026-04-02",
+        "source": "reconstructed-retained",
+        "stars": 266
+      },
+      {
+        "date": "2026-04-06",
+        "source": "reconstructed-retained",
+        "stars": 268
+      },
+      {
+        "date": "2026-04-07",
+        "source": "reconstructed-retained",
+        "stars": 269
+      },
+      {
+        "date": "2026-04-09",
+        "source": "reconstructed-retained",
+        "stars": 271
+      },
+      {
+        "date": "2026-04-10",
+        "source": "reconstructed-retained",
+        "stars": 273
+      },
+      {
+        "date": "2026-04-11",
+        "source": "reconstructed-retained",
+        "stars": 274
+      },
+      {
+        "date": "2026-04-13",
+        "source": "reconstructed-retained",
+        "stars": 275
+      },
+      {
+        "date": "2026-04-14",
+        "source": "reconstructed-retained",
+        "stars": 276
+      },
+      {
+        "date": "2026-04-15",
+        "source": "reconstructed-retained",
+        "stars": 277
+      },
+      {
+        "date": "2026-04-16",
+        "source": "reconstructed-retained",
+        "stars": 280
+      },
+      {
+        "date": "2026-04-17",
+        "source": "reconstructed-retained",
+        "stars": 281
+      },
+      {
+        "date": "2026-04-18",
+        "source": "reconstructed-retained",
+        "stars": 284
+      },
+      {
+        "date": "2026-04-19",
+        "source": "reconstructed-retained",
+        "stars": 285
+      },
+      {
+        "date": "2026-04-21",
+        "source": "reconstructed-retained",
+        "stars": 290
+      },
+      {
+        "date": "2026-04-25",
+        "source": "reconstructed-retained",
+        "stars": 291
+      },
+      {
+        "date": "2026-04-26",
+        "source": "reconstructed-retained",
+        "stars": 292
+      },
+      {
+        "date": "2026-04-27",
+        "source": "reconstructed-retained",
+        "stars": 310
+      },
+      {
+        "date": "2026-04-28",
+        "source": "reconstructed-retained",
+        "stars": 314
+      },
+      {
+        "date": "2026-04-29",
+        "source": "reconstructed-retained",
+        "stars": 316
+      },
+      {
+        "date": "2026-04-30",
+        "source": "reconstructed-retained",
+        "stars": 318
+      },
+      {
+        "date": "2026-05-01",
+        "source": "reconstructed-retained",
+        "stars": 320
+      },
+      {
+        "date": "2026-05-04",
+        "source": "reconstructed-retained",
+        "stars": 321
+      },
+      {
+        "date": "2026-05-05",
+        "source": "reconstructed-retained",
+        "stars": 323
+      },
+      {
+        "date": "2026-05-06",
+        "source": "reconstructed-retained",
+        "stars": 325
+      },
+      {
+        "date": "2026-05-07",
+        "source": "reconstructed-retained",
+        "stars": 326
+      },
+      {
+        "date": "2026-05-08",
+        "source": "reconstructed-retained",
+        "stars": 327
+      },
+      {
+        "date": "2026-05-09",
+        "source": "reconstructed-retained",
+        "stars": 330
+      },
+      {
+        "date": "2026-05-10",
+        "source": "reconstructed-retained",
+        "stars": 331
+      },
+      {
+        "date": "2026-05-16",
+        "source": "reconstructed-retained",
+        "stars": 332
+      },
+      {
+        "date": "2026-05-17",
+        "source": "reconstructed-retained",
+        "stars": 333
+      },
+      {
+        "date": "2026-05-18",
+        "source": "reconstructed-retained",
+        "stars": 335
+      },
+      {
+        "date": "2026-05-19",
+        "source": "reconstructed-retained",
+        "stars": 336
+      },
+      {
+        "date": "2026-05-20",
+        "source": "reconstructed-retained",
+        "stars": 337
+      },
+      {
+        "date": "2026-05-21",
+        "source": "reconstructed-retained",
+        "stars": 338
+      },
+      {
+        "date": "2026-05-22",
+        "source": "reconstructed-retained",
+        "stars": 339
+      },
+      {
+        "date": "2026-05-23",
+        "source": "reconstructed-retained",
+        "stars": 340
+      },
+      {
+        "date": "2026-05-25",
+        "source": "reconstructed-retained",
+        "stars": 341
+      },
+      {
+        "date": "2026-05-27",
+        "source": "reconstructed-retained",
+        "stars": 342
+      },
+      {
+        "date": "2026-05-29",
+        "source": "reconstructed-retained",
+        "stars": 343
+      },
+      {
+        "date": "2026-06-01",
+        "source": "reconstructed-retained",
+        "stars": 344
+      },
+      {
+        "date": "2026-06-03",
+        "source": "reconstructed-retained",
+        "stars": 346
+      },
+      {
+        "date": "2026-06-06",
+        "source": "reconstructed-retained",
+        "stars": 348
+      },
+      {
+        "date": "2026-06-08",
+        "source": "reconstructed-retained",
+        "stars": 349
+      },
+      {
+        "date": "2026-06-09",
+        "source": "reconstructed-retained",
+        "stars": 351
+      },
+      {
+        "date": "2026-06-11",
+        "source": "reconstructed-retained",
+        "stars": 352
+      },
+      {
+        "date": "2026-06-14",
+        "source": "reconstructed-retained",
+        "stars": 355
+      },
+      {
+        "date": "2026-06-15",
+        "source": "reconstructed-retained",
+        "stars": 358
+      },
+      {
+        "date": "2026-06-18",
+        "source": "reconstructed-retained",
+        "stars": 359
+      },
+      {
+        "date": "2026-06-19",
+        "source": "reconstructed-retained",
+        "stars": 361
+      },
+      {
+        "date": "2026-06-20",
+        "source": "reconstructed-retained",
+        "stars": 362
+      },
+      {
+        "date": "2026-06-21",
+        "source": "reconstructed-retained",
+        "stars": 363
+      },
+      {
+        "date": "2026-06-22",
+        "source": "reconstructed-retained",
+        "stars": 365
+      },
+      {
+        "date": "2026-06-25",
+        "source": "reconstructed-retained",
+        "stars": 366
+      },
+      {
+        "date": "2026-06-27",
+        "source": "reconstructed-retained",
+        "stars": 369
+      },
+      {
+        "date": "2026-07-03",
+        "source": "reconstructed-retained",
+        "stars": 371
+      },
+      {
+        "date": "2026-07-04",
+        "source": "reconstructed-retained",
+        "stars": 372
+      },
+      {
+        "date": "2026-07-06",
+        "source": "reconstructed-retained",
+        "stars": 373
+      },
+      {
+        "date": "2026-07-10",
+        "source": "reconstructed-retained",
+        "stars": 374
+      },
+      {
+        "date": "2026-07-11",
+        "source": "reconstructed-retained",
+        "stars": 375
+      },
+      {
+        "date": "2026-07-13",
+        "source": "reconstructed-retained",
+        "stars": 376
+      },
+      {
+        "date": "2026-07-14",
+        "source": "reconstructed-retained",
+        "stars": 378
+      },
+      {
+        "date": "2026-07-16",
+        "source": "reconstructed-retained",
+        "stars": 381
+      },
+      {
+        "date": "2026-07-19",
+        "source": "reconstructed-retained",
+        "stars": 382
+      },
+      {
+        "date": "2026-07-20",
+        "source": "reconstructed-retained",
+        "stars": 383
+      },
+      {
+        "date": "2026-07-22",
+        "source": "reconstructed-retained",
+        "stars": 386
+      },
+      {
+        "date": "2026-07-23",
+        "source": "reconstructed-retained",
+        "stars": 388
+      },
+      {
+        "date": "2026-07-24",
+        "source": "reconstructed-retained",
+        "stars": 389
+      },
+      {
+        "date": "2026-07-25",
+        "source": "reconstructed-retained",
+        "stars": 392
+      },
+      {
+        "date": "2026-07-27",
+        "source": "reconstructed-retained",
+        "stars": 393
+      },
+      {
+        "date": "2026-07-30",
+        "source": "reconstructed-retained",
+        "stars": 394
+      },
+      {
+        "date": "2026-08-03",
+        "source": "reconstructed-retained",
+        "stars": 395
+      },
+      {
+        "date": "2026-08-05",
+        "source": "reconstructed-retained",
+        "stars": 396
+      },
+      {
+        "date": "2026-08-06",
+        "source": "reconstructed-retained",
+        "stars": 397
+      },
+      {
+        "date": "2026-08-07",
+        "source": "reconstructed-retained",
+        "stars": 398
+      },
+      {
+        "date": "2026-08-09",
+        "source": "reconstructed-retained",
+        "stars": 399
+      },
+      {
+        "date": "2026-08-10",
+        "source": "reconstructed-retained",
+        "stars": 400
+      },
+      {
+        "date": "2026-08-13",
+        "source": "reconstructed-retained",
+        "stars": 401
+      },
+      {
+        "date": "2026-08-14",
+        "source": "reconstructed-retained",
+        "stars": 403
+      },
+      {
+        "date": "2026-08-15",
+        "source": "reconstructed-retained",
+        "stars": 406
+      },
+      {
+        "date": "2026-08-17",
+        "source": "reconstructed-retained",
+        "stars": 407
+      },
+      {
+        "date": "2026-08-18",
+        "source": "reconstructed-retained",
+        "stars": 408
+      },
+      {
+        "date": "2026-08-20",
+        "source": "reconstructed-retained",
+        "stars": 410
+      },
+      {
+        "date": "2026-08-21",
+        "source": "reconstructed-retained",
+        "stars": 414
+      },
+      {
+        "date": "2026-08-23",
+        "source": "reconstructed-retained",
+        "stars": 415
+      },
+      {
+        "date": "2026-08-25",
+        "source": "reconstructed-retained",
+        "stars": 416
+      },
+      {
+        "date": "2026-08-29",
+        "source": "reconstructed-retained",
+        "stars": 417
+      },
+      {
+        "date": "2026-08-30",
+        "source": "reconstructed-retained",
+        "stars": 419
+      },
+      {
+        "date": "2026-08-31",
+        "source": "reconstructed-retained",
+        "stars": 421
+      },
+      {
+        "date": "2026-09-01",
+        "source": "reconstructed-retained",
+        "stars": 422
+      },
+      {
+        "date": "2026-09-04",
+        "source": "reconstructed-retained",
+        "stars": 424
+      },
+      {
+        "date": "2026-09-06",
+        "source": "reconstructed-retained",
+        "stars": 425
+      },
+      {
+        "date": "2026-09-07",
+        "source": "reconstructed-retained",
+        "stars": 426
+      },
+      {
+        "date": "2026-09-10",
+        "source": "reconstructed-retained",
+        "stars": 429
+      },
+      {
+        "date": "2026-09-11",
+        "source": "reconstructed-retained",
+        "stars": 430
+      },
+      {
+        "date": "2026-09-12",
+        "source": "reconstructed-retained",
+        "stars": 432
+      },
+      {
+        "date": "2026-09-13",
+        "source": "reconstructed-retained",
+        "stars": 433
+      },
+      {
+        "date": "2026-09-14",
+        "source": "reconstructed-retained",
+        "stars": 436
+      },
+      {
+        "date": "2026-09-15",
+        "source": "reconstructed-retained",
+        "stars": 441
+      },
+      {
+        "date": "2026-09-16",
+        "source": "reconstructed-retained",
+        "stars": 443
+      },
+      {
+        "date": "2026-09-17",
+        "source": "reconstructed-retained",
+        "stars": 444
+      },
+      {
+        "date": "2026-09-20",
+        "source": "reconstructed-retained",
+        "stars": 445
+      },
+      {
+        "date": "2026-09-23",
+        "source": "reconstructed-retained",
+        "stars": 447
+      },
+      {
+        "date": "2026-09-24",
+        "source": "reconstructed-retained",
+        "stars": 448
+      },
+      {
+        "date": "2026-09-25",
+        "source": "reconstructed-retained",
+        "stars": 450
+      },
+      {
+        "date": "2026-09-27",
+        "source": "reconstructed-retained",
+        "stars": 454
+      },
+      {
+        "date": "2026-09-28",
+        "source": "reconstructed-retained",
+        "stars": 455
+      },
+      {
+        "date": "2026-09-29",
+        "source": "reconstructed-retained",
+        "stars": 458
+      },
+      {
+        "date": "2026-09-30",
+        "source": "reconstructed-retained",
+        "stars": 461
+      },
+      {
+        "date": "2026-10-02",
+        "source": "reconstructed-retained",
+        "stars": 464
+      },
+      {
+        "date": "2026-10-03",
+        "source": "reconstructed-retained",
+        "stars": 466
+      },
+      {
+        "date": "2026-10-04",
+        "source": "reconstructed-retained",
+        "stars": 468
+      },
+      {
+        "date": "2026-10-05",
+        "source": "reconstructed-retained",
+        "stars": 469
+      },
+      {
+        "date": "2026-10-06",
+        "source": "reconstructed-retained",
+        "stars": 471
+      },
+      {
+        "date": "2026-10-07",
+        "source": "reconstructed-retained",
+        "stars": 474
+      },
+      {
+        "date": "2026-10-09",
+        "source": "reconstructed-retained",
+        "stars": 476
+      },
+      {
+        "date": "2026-10-17",
+        "source": "reconstructed-retained",
+        "stars": 477
+      },
+      {
+        "date": "2026-10-18",
+        "source": "reconstructed-retained",
+        "stars": 478
+      },
+      {
+        "date": "2026-10-19",
+        "source": "reconstructed-retained",
+        "stars": 479
+      },
+      {
+        "date": "2026-10-20",
+        "source": "reconstructed-retained",
+        "stars": 480
+      },
+      {
+        "date": "2026-10-22",
+        "source": "reconstructed-retained",
+        "stars": 482
+      },
+      {
+        "date": "2026-10-23",
+        "source": "reconstructed-retained",
+        "stars": 483
+      },
+      {
+        "date": "2026-10-25",
+        "source": "reconstructed-retained",
+        "stars": 484
+      },
+      {
+        "date": "2026-10-27",
+        "source": "reconstructed-retained",
+        "stars": 485
+      },
+      {
+        "date": "2026-10-29",
+        "source": "reconstructed-retained",
+        "stars": 486
+      },
+      {
+        "date": "2026-10-30",
+        "source": "reconstructed-retained",
+        "stars": 488
+      },
+      {
+        "date": "2026-10-31",
+        "source": "reconstructed-retained",
+        "stars": 489
+      },
+      {
+        "date": "2026-11-04",
+        "source": "reconstructed-retained",
+        "stars": 491
+      },
+      {
+        "date": "2026-11-12",
+        "source": "reconstructed-retained",
+        "stars": 492
+      },
+      {
+        "date": "2026-11-13",
+        "source": "reconstructed-retained",
+        "stars": 494
+      },
+      {
+        "date": "2026-11-14",
+        "source": "reconstructed-retained",
+        "stars": 495
+      },
+      {
+        "date": "2026-11-15",
+        "source": "reconstructed-retained",
+        "stars": 496
+      },
+      {
+        "date": "2026-11-18",
+        "source": "reconstructed-retained",
+        "stars": 497
+      },
+      {
+        "date": "2026-11-21",
+        "source": "reconstructed-retained",
+        "stars": 499
+      },
+      {
+        "date": "2026-11-22",
+        "source": "reconstructed-retained",
+        "stars": 500
+      },
+      {
+        "date": "2026-11-23",
+        "source": "reconstructed-retained",
+        "stars": 501
+      },
+      {
+        "date": "2026-11-26",
+        "source": "reconstructed-retained",
+        "stars": 503
+      },
+      {
+        "date": "2026-12-01",
+        "source": "reconstructed-retained",
+        "stars": 504
+      },
+      {
+        "date": "2026-12-02",
+        "source": "reconstructed-retained",
+        "stars": 506
+      },
+      {
+        "date": "2026-12-03",
+        "source": "reconstructed-retained",
+        "stars": 510
+      },
+      {
+        "date": "2026-12-04",
+        "source": "reconstructed-retained",
+        "stars": 513
+      },
+      {
+        "date": "2026-12-05",
+        "source": "reconstructed-retained",
+        "stars": 520
+      },
+      {
+        "date": "2026-12-06",
+        "source": "reconstructed-retained",
+        "stars": 527
+      },
+      {
+        "date": "2026-12-08",
+        "source": "reconstructed-retained",
+        "stars": 528
+      },
+      {
+        "date": "2026-12-10",
+        "source": "reconstructed-retained",
+        "stars": 529
+      },
+      {
+        "date": "2026-12-12",
+        "source": "reconstructed-retained",
+        "stars": 530
+      },
+      {
+        "date": "2026-12-14",
+        "source": "reconstructed-retained",
+        "stars": 532
+      }
+    ],
+    "I-am-PUID-0/NeutArr": [
+      {
+        "date": "2026-03-03",
+        "source": "reconstructed-retained",
+        "stars": 1
+      },
+      {
+        "date": "2026-03-04",
+        "source": "reconstructed-retained",
+        "stars": 3
+      },
+      {
+        "date": "2026-03-06",
+        "source": "reconstructed-retained",
+        "stars": 4
+      },
+      {
+        "date": "2026-03-07",
+        "source": "reconstructed-retained",
+        "stars": 6
+      },
+      {
+        "date": "2026-03-10",
+        "source": "reconstructed-retained",
+        "stars": 8
+      },
+      {
+        "date": "2026-03-13",
+        "source": "reconstructed-retained",
+        "stars": 9
+      },
+      {
+        "date": "2026-03-14",
+        "source": "reconstructed-retained",
+        "stars": 10
+      },
+      {
+        "date": "2026-03-17",
+        "source": "reconstructed-retained",
+        "stars": 16
+      },
+      {
+        "date": "2026-03-19",
+        "source": "reconstructed-retained",
+        "stars": 17
+      },
+      {
+        "date": "2026-03-20",
+        "source": "reconstructed-retained",
+        "stars": 18
+      },
+      {
+        "date": "2026-03-21",
+        "source": "reconstructed-retained",
+        "stars": 21
+      },
+      {
+        "date": "2026-03-23",
+        "source": "reconstructed-retained",
+        "stars": 24
+      },
+      {
+        "date": "2026-03-24",
+        "source": "reconstructed-retained",
+        "stars": 25
+      },
+      {
+        "date": "2026-03-25",
+        "source": "reconstructed-retained",
+        "stars": 26
+      },
+      {
+        "date": "2026-03-26",
+        "source": "reconstructed-retained",
+        "stars": 28
+      },
+      {
+        "date": "2026-03-31",
+        "source": "reconstructed-retained",
+        "stars": 30
+      },
+      {
+        "date": "2026-04-01",
+        "source": "reconstructed-retained",
+        "stars": 31
+      },
+      {
+        "date": "2026-04-05",
+        "source": "reconstructed-retained",
+        "stars": 33
+      },
+      {
+        "date": "2026-04-06",
+        "source": "reconstructed-retained",
+        "stars": 35
+      },
+      {
+        "date": "2026-04-12",
+        "source": "reconstructed-retained",
+        "stars": 36
+      },
+      {
+        "date": "2026-04-14",
+        "source": "reconstructed-retained",
+        "stars": 37
+      },
+      {
+        "date": "2026-04-15",
+        "source": "reconstructed-retained",
+        "stars": 39
+      },
+      {
+        "date": "2026-04-16",
+        "source": "reconstructed-retained",
+        "stars": 40
+      },
+      {
+        "date": "2026-04-19",
+        "source": "reconstructed-retained",
+        "stars": 41
+      },
+      {
+        "date": "2026-04-20",
+        "source": "reconstructed-retained",
+        "stars": 42
+      },
+      {
+        "date": "2026-04-21",
+        "source": "reconstructed-retained",
+        "stars": 43
+      },
+      {
+        "date": "2026-04-23",
+        "source": "reconstructed-retained",
+        "stars": 44
+      },
+      {
+        "date": "2026-04-26",
+        "source": "reconstructed-retained",
+        "stars": 45
+      },
+      {
+        "date": "2026-04-27",
+        "source": "reconstructed-retained",
+        "stars": 46
+      },
+      {
+        "date": "2026-04-30",
+        "source": "reconstructed-retained",
+        "stars": 47
+      },
+      {
+        "date": "2026-05-02",
+        "source": "reconstructed-retained",
+        "stars": 48
+      },
+      {
+        "date": "2026-05-04",
+        "source": "reconstructed-retained",
+        "stars": 49
+      },
+      {
+        "date": "2026-05-06",
+        "source": "reconstructed-retained",
+        "stars": 51
+      },
+      {
+        "date": "2026-05-08",
+        "source": "reconstructed-retained",
+        "stars": 52
+      },
+      {
+        "date": "2026-05-12",
+        "source": "reconstructed-retained",
+        "stars": 53
+      },
+      {
+        "date": "2026-05-13",
+        "source": "reconstructed-retained",
+        "stars": 56
+      },
+      {
+        "date": "2026-05-16",
+        "source": "reconstructed-retained",
+        "stars": 57
+      },
+      {
+        "date": "2026-05-17",
+        "source": "reconstructed-retained",
+        "stars": 58
+      },
+      {
+        "date": "2026-05-18",
+        "source": "reconstructed-retained",
+        "stars": 59
+      },
+      {
+        "date": "2026-05-21",
+        "source": "reconstructed-retained",
+        "stars": 60
+      },
+      {
+        "date": "2026-05-26",
+        "source": "reconstructed-retained",
+        "stars": 61
+      },
+      {
+        "date": "2026-05-27",
+        "source": "reconstructed-retained",
+        "stars": 62
+      },
+      {
+        "date": "2026-05-29",
+        "source": "reconstructed-retained",
+        "stars": 64
+      },
+      {
+        "date": "2026-05-30",
+        "source": "reconstructed-retained",
+        "stars": 65
+      },
+      {
+        "date": "2026-05-31",
+        "source": "reconstructed-retained",
+        "stars": 66
+      },
+      {
+        "date": "2026-06-05",
+        "source": "reconstructed-retained",
+        "stars": 67
+      },
+      {
+        "date": "2026-06-22",
+        "source": "reconstructed-retained",
+        "stars": 68
+      },
+      {
+        "date": "2026-06-25",
+        "source": "reconstructed-retained",
+        "stars": 69
+      },
+      {
+        "date": "2026-06-27",
+        "source": "reconstructed-retained",
+        "stars": 71
+      },
+      {
+        "date": "2026-07-03",
+        "source": "reconstructed-retained",
+        "stars": 72
+      },
+      {
+        "date": "2026-07-05",
+        "source": "reconstructed-retained",
+        "stars": 73
+      },
+      {
+        "date": "2026-07-13",
+        "source": "reconstructed-retained",
+        "stars": 74
+      },
+      {
+        "date": "2026-07-14",
+        "source": "reconstructed-retained",
+        "stars": 75
+      },
+      {
+        "date": "2026-07-15",
+        "source": "reconstructed-retained",
+        "stars": 76
+      },
+      {
+        "date": "2026-07-18",
+        "source": "reconstructed-retained",
+        "stars": 77
+      },
+      {
+        "date": "2026-07-21",
+        "source": "reconstructed-retained",
+        "stars": 79
+      },
+      {
+        "date": "2026-07-24",
+        "source": "reconstructed-retained",
+        "stars": 80
+      },
+      {
+        "date": "2026-07-30",
+        "source": "reconstructed-retained",
+        "stars": 81
+      },
+      {
+        "date": "2026-08-05",
+        "source": "reconstructed-retained",
+        "stars": 82
+      },
+      {
+        "date": "2026-08-11",
+        "source": "reconstructed-retained",
+        "stars": 83
+      },
+      {
+        "date": "2026-08-16",
+        "source": "reconstructed-retained",
+        "stars": 84
+      },
+      {
+        "date": "2026-08-17",
+        "source": "reconstructed-retained",
+        "stars": 85
+      },
+      {
+        "date": "2026-08-28",
+        "source": "reconstructed-retained",
+        "stars": 86
+      },
+      {
+        "date": "2026-08-31",
+        "source": "reconstructed-retained",
+        "stars": 87
+      },
+      {
+        "date": "2026-09-03",
+        "source": "reconstructed-retained",
+        "stars": 88
+      },
+      {
+        "date": "2026-09-04",
+        "source": "reconstructed-retained",
+        "stars": 89
+      },
+      {
+        "date": "2026-09-10",
+        "source": "reconstructed-retained",
+        "stars": 90
+      },
+      {
+        "date": "2026-09-12",
+        "source": "reconstructed-retained",
+        "stars": 91
+      },
+      {
+        "date": "2026-09-15",
+        "source": "reconstructed-retained",
+        "stars": 92
+      },
+      {
+        "date": "2026-09-16",
+        "source": "reconstructed-retained",
+        "stars": 93
+      },
+      {
+        "date": "2026-09-23",
+        "source": "reconstructed-retained",
+        "stars": 94
+      },
+      {
+        "date": "2026-09-28",
+        "source": "reconstructed-retained",
+        "stars": 95
+      },
+      {
+        "date": "2026-10-09",
+        "source": "reconstructed-retained",
+        "stars": 96
+      },
+      {
+        "date": "2026-10-10",
+        "source": "reconstructed-retained",
+        "stars": 97
+      },
+      {
+        "date": "2026-10-14",
+        "source": "reconstructed-retained",
+        "stars": 98
+      },
+      {
+        "date": "2026-10-16",
+        "source": "reconstructed-retained",
+        "stars": 100
+      },
+      {
+        "date": "2026-10-27",
+        "source": "reconstructed-retained",
+        "stars": 101
+      },
+      {
+        "date": "2026-11-13",
+        "source": "reconstructed-retained",
+        "stars": 102
+      },
+      {
+        "date": "2026-11-19",
+        "source": "reconstructed-retained",
+        "stars": 103
+      },
+      {
+        "date": "2026-12-06",
+        "source": "reconstructed-retained",
+        "stars": 104
+      }
+    ],
+    "I-am-PUID-0/traefik-proxy-admin": [
+      {
+        "date": "2026-05-24",
+        "source": "reconstructed-retained",
+        "stars": 1
+      },
+      {
+        "date": "2026-05-26",
+        "source": "reconstructed-retained",
+        "stars": 2
+      },
+      {
+        "date": "2026-05-28",
+        "source": "reconstructed-retained",
+        "stars": 3
+      },
+      {
+        "date": "2026-06-05",
+        "source": "reconstructed-retained",
+        "stars": 4
+      },
+      {
+        "date": "2026-06-14",
+        "source": "reconstructed-retained",
+        "stars": 5
+      },
+      {
+        "date": "2026-07-24",
+        "source": "reconstructed-retained",
+        "stars": 6
+      },
+      {
+        "date": "2026-08-17",
+        "source": "reconstructed-retained",
+        "stars": 7
+      },
+      {
+        "date": "2026-09-10",
+        "source": "reconstructed-retained",
+        "stars": 8
+      },
+      {
+        "date": "2026-09-29",
+        "source": "reconstructed-retained",
+        "stars": 9
+      }
+    ],
+    "nicocapalbo/dmbdb": [
+      {
+        "date": "2026-01-06",
+        "source": "reconstructed-retained",
+        "stars": 3
+      },
+      {
+        "date": "2026-02-02",
+        "source": "reconstructed-retained",
+        "stars": 4
+      },
+      {
+        "date": "2026-02-03",
+        "source": "reconstructed-retained",
+        "stars": 5
+      },
+      {
+        "date": "2026-05-30",
+        "source": "reconstructed-retained",
+        "stars": 6
+      },
+      {
+        "date": "2026-06-03",
+        "source": "reconstructed-retained",
+        "stars": 7
+      },
+      {
+        "date": "2026-07-24",
+        "source": "reconstructed-retained",
+        "stars": 8
+      },
+      {
+        "date": "2026-09-10",
+        "source": "reconstructed-retained",
+        "stars": 9
+      },
+      {
+        "date": "2026-09-23",
+        "source": "reconstructed-retained",
+        "stars": 10
+      }
+    ]
+  },
+  "stars": 655,
+  "unique_contributors": 10,
+  "updated_at": "2026-12-16T22:30:15+00:00"
+}

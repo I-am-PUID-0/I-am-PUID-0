@@ -1,0 +1,2 @@
+# Optional browser acceptance tooling; not required for scheduled generation.
+playwright==1.66.0

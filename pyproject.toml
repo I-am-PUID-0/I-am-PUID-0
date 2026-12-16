@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=78"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "puid-profile"
+version = "0.1.0"
+description = "A self-contained public GitHub profile rendered as an electrical control surface"
+requires-python = ">=3.12"
+dependencies = ["PyYAML==6.0.3"]
+
+[tool.setuptools]
+packages = ["scripts"]
+
+[project.optional-dependencies]
+preview = ["playwright==1.66.0"]

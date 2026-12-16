@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="304" viewBox="0 0 480 304" role="img" aria-labelledby="title desc">
+<title id="title">dmbdb: Primary developer. The DUMB frontend. Configure services, inspect logs, and operate the stack from one interface.</title><desc id="desc">dmbdb: stars, forks, releases, and recent development.</desc>
+<style>
+text{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;fill:#1F2328}
+.muted{fill:#59636E}.cyan{fill:#007B94}.green{fill:#16732C}.amber{fill:#8A5C00}
+.trace{fill:none;stroke:#D0D7DE;stroke-width:1.2}.wire{fill:none;stroke:#007B94;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.label{letter-spacing:1.7px}.small{font-size:11px}.body{font-size:13px}
+.signal{stroke-dasharray:45 2000;animation:travel 14.0s linear infinite}.pulse{animation:pulse 14.0s ease-in-out infinite}.reveal{animation:reveal 14.0s ease-in-out infinite}
+@keyframes travel{0%,8%{stroke-dashoffset:100;opacity:0}10%{stroke-dashoffset:0;opacity:1}60%{stroke-dashoffset:-1500;opacity:1}68%,100%{stroke-dashoffset:-1500;opacity:0}}
+@keyframes pulse{0%,25%,100%{opacity:.35}40%,72%{opacity:1}}
+@keyframes reveal{0%,38%,100%{opacity:.72}48%,84%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.signal,.pulse,.reveal{animation:none!important}.signal{display:none}}
+
+</style><rect x=".5" y=".5" width="479" height="303" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+<text x="26" y="29" font-size="9" class="cyan label" >COMPANION / DUMB FRONTEND</text><text x="26" y="66" font-size="25" class="" font-weight="650" letter-spacing="-.9">dmbdb</text><text x="26" y="92" font-size="15" class="muted" >Primary developer</text><text x="26" y="125" font-size="15" class="muted" >The DUMB frontend. Configure services, inspect</text><text x="26" y="147" font-size="15" class="muted" >logs, and operate the stack from one…</text><text x="26" y="183" font-size="25" class="" font-weight="600">10</text><text x="26" y="204" font-size="15" class="muted label" >STARS</text><text x="166" y="183" font-size="25" class="" font-weight="600">3</text><text x="166" y="204" font-size="15" class="muted label" >FORKS</text><text x="454" y="29" font-size="13" class="muted" text-anchor="end">JavaScript</text><text x="26" y="259" font-size="12" class="muted label" >STABLE RELEASE</text><text x="26" y="278" font-size="15" class="" >v1.93.0</text><text x="454" y="278" font-size="12" class="muted" text-anchor="end">2026-12-12</text><text x="26" y="291" font-size="8" class="muted" >REPOSITORY / nicocapalbo/dmbdb</text><text x="454" y="92" font-size="9" class="green" text-anchor="end">LAST CI / SUCCESS</text>
+</svg>

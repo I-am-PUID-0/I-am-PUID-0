@@ -1,0 +1,15 @@
+{
+  "dark": {
+    "caption": "DUMB Service Dashboard · public documentation example data, not a live deployment.",
+    "sha256": "f050f36b8fbd362cd1739eea2319faee45e5e37b5ac1e51d30ddb3f6d63921c0",
+    "status": "current",
+    "url": "https://dumbarr.com/assets/images/guides/showcase/preview/dark.webp"
+  },
+  "light": {
+    "caption": "DUMB Service Dashboard · public documentation example data, not a live deployment.",
+    "sha256": "bbec590785935254e47bdf9995561dc2cb6544064477f32e70ea99d15d442408",
+    "status": "current",
+    "url": "https://dumbarr.com/assets/images/guides/showcase/preview/light.webp"
+  },
+  "schema_version": 1
+}

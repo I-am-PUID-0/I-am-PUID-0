@@ -1,0 +1,133 @@
+schema_version: 1
+profile:
+  username: I-am-PUID-0
+  sponsors_url: https://github.com/sponsors/I-am-PUID-0
+  website: https://dumbarr.com/
+  discord_url: https://discord.gg/T6uZGy5XYb
+  discord_source: https://github.com/I-am-PUID-0/DUMB/blob/dev/README.md
+projects:
+  - repository: I-am-PUID-0/DUMB
+    display_name: DUMB
+    slug: dumb
+    role: Creator and maintainer
+    description: Distributed Unlimited Media Bridge. One control plane for a self-hosted media stack.
+    featured: true
+    build_workflow: ci.yml
+    flagship: true
+    docker_repository: iampuid0/dumb
+    website: https://dumbarr.com/
+    include_in_metrics: true
+  - repository: nicocapalbo/dmbdb
+    display_name: dmbdb
+    slug: dmbdb
+    role: Primary developer
+    description: The DUMB frontend. Configure services, inspect logs, and operate the stack from one interface.
+    featured: true
+    build_workflow: ci.yml
+    include_in_metrics: true
+    website: https://dumbarr.com/frontend/
+    related_to: I-am-PUID-0/DUMB
+  - repository: I-am-PUID-0/NeutArr
+    display_name: NeutArr
+    slug: neutarr
+    role: Fork maintainer and developer
+    description: Automated missing-media searches, upgrades, and queue maintenance for Arr applications.
+    featured: true
+    build_workflow: ci.yml
+    docker_repository: iampuid0/neutarr
+    include_in_metrics: true
+    upstream: https://github.com/elfhosted/newtarr
+    upstream_name: ElfHosted NewtArr
+    attribution: Fork of ElfHosted NewtArr, itself based on Huntarr v6.6.3.
+    attribution_source: https://github.com/I-am-PUID-0/NeutArr/blob/main/README.md
+  - repository: I-am-PUID-0/traefik-proxy-admin
+    display_name: Traefik Proxy Admin
+    slug: traefik-proxy-admin
+    role: Fork maintainer and developer
+    description: A web interface for Traefik routing, access control, and proxy configuration.
+    featured: true
+    build_workflow: ci.yml
+    docker_repository: iampuid0/traefik-proxy-admin
+    include_in_metrics: true
+    upstream: https://github.com/Janhouse/traefik-proxy-admin
+    upstream_name: Janhouse / traefik-proxy-admin
+    attribution: Maintained fork of Janhouse/traefik-proxy-admin.
+    attribution_source: https://github.com/I-am-PUID-0/traefik-proxy-admin
+legacy_projects:
+  - repository: I-am-PUID-0/pdrcrd
+    display_name: pdrcrd
+    slug: pdrcrd
+    role: Archived project
+    description: Earlier media-stack project; its README directs users to DUMB.
+    successor: I-am-PUID-0/DUMB
+    relationship: Successor recommended by archived README; not a claim of direct code ancestry.
+    relationship_source: https://github.com/I-am-PUID-0/pdrcrd#readme
+    include_in_metrics: false
+  - repository: I-am-PUID-0/pd_zurg
+    display_name: pd_zurg
+    slug: pd-zurg
+    role: Archived project
+    description: Earlier media-stack project; its README directs users to DUMB.
+    successor: I-am-PUID-0/DUMB
+    relationship: Successor recommended by archived README; not a claim of direct code ancestry.
+    relationship_source: https://github.com/I-am-PUID-0/pd_zurg#readme
+    include_in_metrics: false
+  - repository: I-am-PUID-0/DMB
+    display_name: DMB
+    slug: dmb
+    role: Archived project
+    description: Earlier media bridge; its README directs users to DUMB.
+    successor: I-am-PUID-0/DUMB
+    relationship: Successor recommended by archived README; not a claim of direct code ancestry.
+    relationship_source: https://github.com/I-am-PUID-0/DMB#readme
+    include_in_metrics: false
+refresh:
+  cron: '17 */6 * * *'
+  timeout_seconds: 20
+  retries: 3
+  max_pages: 30
+history:
+  retention_days: 400
+  reconstruct_stars: true
+  star_max_pages: 30
+releases:
+  include_prereleases: true
+  limit: 5
+animation:
+  enabled: true
+  period_seconds: 14
+sections:
+  overview: true
+  projects: true
+  releases: true
+  activity: true
+  history: true
+  support: true
+  footer: true
+themes:
+  dark:
+    background: '#0D1117'
+    secondary: '#161B22'
+    border: '#30363D'
+    text: '#E6EDF3'
+    muted: '#8B949E'
+    cyan: '#00D4FF'
+    green: '#39D353'
+    amber: '#D29922'
+    red: '#F85149'
+  light:
+    background: '#FFFFFF'
+    secondary: '#F6F8FA'
+    border: '#D0D7DE'
+    text: '#1F2328'
+    muted: '#59636E'
+    cyan: '#007B94'
+    green: '#16732C'
+    amber: '#8A5C00'
+    red: '#CF222E'
+screenshot:
+  enabled: true
+  dark_url: https://dumbarr.com/assets/images/guides/showcase/preview/dark.webp
+  light_url: https://dumbarr.com/assets/images/guides/showcase/preview/light.webp
+  source: https://github.com/I-am-PUID-0/DUMB_docs
+  caption: DUMB Service Dashboard
