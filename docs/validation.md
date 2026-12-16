@@ -32,10 +32,26 @@ identified separately and is never substituted for observed net star totals.
 
 ## Publication checks
 
-The rendered preview was approved for publication on **2026-12-16**. Hosted
-Actions, native GitHub rendering, and the Python 3.13/3.14 CI matrix are the
-publication checks to complete after the initial push. Results will be recorded
-here once verified. GitHub may cache images or delay scheduled jobs.
+The rendered preview was approved and published on **2026-12-16** at
+[github.com/I-am-PUID-0](https://github.com/I-am-PUID-0), from the matching public
+[profile repository](https://github.com/I-am-PUID-0/I-am-PUID-0).
+
+- [Hosted validation](https://github.com/I-am-PUID-0/I-am-PUID-0/actions/runs/49925890219)
+  passed all 67 tests and deterministic rendering checks on Python 3.12, 3.13,
+  and 3.14.
+- The [first automatic refresh](https://github.com/I-am-PUID-0/I-am-PUID-0/actions/runs/49925890123)
+  succeeded using only the built-in GitHub token and committed its generated
+  update as the GitHub Actions bot. All seven GitHub repository sources, all
+  three Docker counters, and public commit history were fresh with no errors.
+  No personal token or additional infrastructure was needed.
+- The actual public GitHub profile was inspected in Chromium at 1440px and
+  390px, in both themes. All ten profile images loaded, GitHub retained the
+  picture sources, and the expected dark/light and desktop/mobile assets were
+  selected. No horizontal page overflow was detected; native screenshots were
+  manually inspected.
+
+Scheduled refreshes are enabled at `17 */6 * * *` UTC. GitHub can cache images or
+delay scheduled jobs; manual dispatch remains available.
 
 No featured repository, DUMB runtime, frontend, product documentation, native
 Proxmox installer, Sponsors page, account setting, or pinned repository was

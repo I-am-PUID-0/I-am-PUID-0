@@ -51,6 +51,7 @@ jobs:
         with:
           name: profile-preview
           path: preview-bundle/
+          include-hidden-files: true
           retention-days: 7
       - name: Commit only changed generated files on the default branch
         if: github.ref_name == github.event.repository.default_branch
