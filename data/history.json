@@ -1609,6 +1609,60 @@
           "stars": 10
         }
       }
+    },
+    {
+      "date": "2026-12-17",
+      "projects": {
+        "I-am-PUID-0/DMB": {
+          "contributor_count": 6,
+          "docker_pulls": null,
+          "forks": 16,
+          "release_count": 74,
+          "stars": 301
+        },
+        "I-am-PUID-0/DUMB": {
+          "contributor_count": 6,
+          "docker_pulls": 198730,
+          "forks": 34,
+          "release_count": 56,
+          "stars": 532
+        },
+        "I-am-PUID-0/NeutArr": {
+          "contributor_count": 2,
+          "docker_pulls": 229467,
+          "forks": 4,
+          "release_count": 17,
+          "stars": 104
+        },
+        "I-am-PUID-0/pd_zurg": {
+          "contributor_count": 2,
+          "docker_pulls": null,
+          "forks": 19,
+          "release_count": 22,
+          "stars": 244
+        },
+        "I-am-PUID-0/pdrcrd": {
+          "contributor_count": 2,
+          "docker_pulls": null,
+          "forks": 6,
+          "release_count": 0,
+          "stars": 90
+        },
+        "I-am-PUID-0/traefik-proxy-admin": {
+          "contributor_count": 2,
+          "docker_pulls": 7928,
+          "forks": 1,
+          "release_count": 39,
+          "stars": 9
+        },
+        "nicocapalbo/dmbdb": {
+          "contributor_count": 3,
+          "docker_pulls": null,
+          "forks": 3,
+          "release_count": 125,
+          "stars": 10
+        }
+      }
     }
   ]
 }
