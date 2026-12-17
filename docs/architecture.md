@@ -24,8 +24,12 @@ render-only to recover. Actions never commits a tree that fails validation.
 
 ## Meaning of metrics
 
-- Stars/forks/contributors/pulls describe **configured projects**, including
-  `nicocapalbo/dmbdb`, not just repositories owned by this account.
+- Overview stars/forks describe **all public repositories owned by the profile
+  account**, including archived work and forks, plus explicitly included shared
+  projects such as `nicocapalbo/dmbdb`. Fork counters come from the fork itself,
+  not its upstream. Featured cards remain an independent explicit registry.
+- Contributors and Docker pulls describe configured projects/images; their
+  narrower scopes are labeled on the overview tiles.
 - Docker pulls count registry downloads, **not people, users, or installations**.
 - Account activity is separately labeled with its actual measured scope. The
   commit contribution view excludes private repository groups and this profile
@@ -34,22 +38,27 @@ render-only to recover. Actions never commits a tree that fails validation.
 - Unique contributors are de-duplicated account names, with bots excluded where
   observable. API pagination caps and incomplete responses remain explicit.
 - Missing metrics are unknown, never zero. Source age/staleness survives outages.
-- Archived repositories are outside active-project adoption totals. Their stars
-  and forks are current observations, not counts at their archival date.
+- Archived repositories contribute to portfolio adoption totals. Their stars and
+  forks are current observations, not counts at their archival date.
 
 Daily snapshots are observations. Timestamped stargazers reconstruct the arrival
 of **current remaining stargazers**, not past net counts or users who unstarred.
 Reconstruction is identified separately from collected history. No historical
 Docker counter is inferred. Comparisons require adequate dated observations;
 the first refresh does not create a year's worth of adoption history.
+Full-portfolio observations are stored separately from curated per-project
+history. Star/fork comparisons require unchanged repository membership; adding
+old work to the displayed scope does not manufacture recent star growth.
 
 ## Trust and privacy boundaries
 
 The registry is operator-owned; external API data is untrusted. Repository names
 are validated, API hosts are fixed, redirects are refused, release links are
 scoped to the allowlisted repository, and external text is escaped for SVG and
-Markdown. Only public repositories are persisted; a positively private result
-must revoke cached publication data. No personal deployment endpoint is queried.
+Markdown. Portfolio discovery is restricted to the configured account's public
+owner endpoint; external-owner additions must be explicitly registered. Only
+public repositories are persisted; a positively private result must revoke cached
+publication data. No personal deployment endpoint is queried.
 
 Tokens come from the environment, are never persisted, and are not sent to
 Docker Hub or screenshot hosts. Public-source failures do not serialize response

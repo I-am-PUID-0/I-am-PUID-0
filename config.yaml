@@ -5,6 +5,10 @@ profile:
   website: https://dumbarr.com/
   discord_url: https://discord.gg/T6uZGy5XYb
   discord_source: https://github.com/I-am-PUID-0/DUMB/blob/dev/README.md
+overview:
+  scope: public_owned_plus_configured
+  include_archived: true
+  include_forks: true
 projects:
   - repository: I-am-PUID-0/DUMB
     display_name: DUMB
@@ -62,7 +66,7 @@ legacy_projects:
     successor: I-am-PUID-0/DUMB
     relationship: Successor recommended by archived README; not a claim of direct code ancestry.
     relationship_source: https://github.com/I-am-PUID-0/pdrcrd#readme
-    include_in_metrics: false
+    include_in_metrics: true
   - repository: I-am-PUID-0/pd_zurg
     display_name: pd_zurg
     slug: pd-zurg
@@ -71,7 +75,7 @@ legacy_projects:
     successor: I-am-PUID-0/DUMB
     relationship: Successor recommended by archived README; not a claim of direct code ancestry.
     relationship_source: https://github.com/I-am-PUID-0/pd_zurg#readme
-    include_in_metrics: false
+    include_in_metrics: true
   - repository: I-am-PUID-0/DMB
     display_name: DMB
     slug: dmb
@@ -80,7 +84,7 @@ legacy_projects:
     successor: I-am-PUID-0/DUMB
     relationship: Successor recommended by archived README; not a claim of direct code ancestry.
     relationship_source: https://github.com/I-am-PUID-0/DMB#readme
-    include_in_metrics: false
+    include_in_metrics: true
 refresh:
   cron: '17 */6 * * *'
   timeout_seconds: 20

@@ -19,6 +19,75 @@ def json_text(value: dict) -> str:
     return json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
 
 
+def validate_portfolio(portfolio: dict, config: dict) -> None:
+    """Only publish the configured owner's public catalog and explicit additions."""
+    from datetime import date
+    from scripts.config import REPOSITORY
+
+    if not portfolio:
+        return
+    owner = config["profile"]["username"]
+    if portfolio.get("schema_version") != 1 or portfolio.get("owner") != owner:
+        raise ValueError("portfolio: owner or schema mismatch")
+    explicit = {p["repository"].lower() for p in config["projects"] if p.get("include_in_metrics", True)}
+    explicit.update(p["repository"].lower() for p in config.get("legacy_projects", []) if p.get("include_in_metrics", False))
+    expected = portfolio.get("expected_repositories", [])
+    if not isinstance(expected, list) or any(not isinstance(repo, str) for repo in expected):
+        raise ValueError("portfolio: expected repository names")
+    identities = set()
+    for repo in expected:
+        if not REPOSITORY.fullmatch(repo) or repo.lower() in identities:
+            raise ValueError("portfolio: malformed or duplicate repository")
+        if repo.split("/")[0].lower() != owner.lower() and repo.lower() not in explicit:
+            raise ValueError("portfolio: repository outside configured public scope")
+        identities.add(repo.lower())
+    def metric(number):
+        if number is not None and (type(number) is not int or number < 0):
+            raise ValueError("portfolio: invalid public counter")
+    rows = portfolio.get("repositories", [])
+    if not isinstance(rows, list):
+        raise ValueError("portfolio: expected public repository list")
+    seen = set()
+    seen_ids = set()
+    for row in rows:
+        if not isinstance(row, dict) or not isinstance(row.get("repository"), str):
+            raise ValueError("portfolio: malformed repository row")
+        repo = row.get("repository", "")
+        if repo.lower() not in identities or repo.lower() in seen or row.get("public") is not True:
+            raise ValueError("portfolio: unexpected, duplicate or non-public repository")
+        seen.add(repo.lower())
+        identifier = row.get("id")
+        if identifier is not None:
+            if type(identifier) is not int or identifier < 1 or identifier in seen_ids:
+                raise ValueError("portfolio: invalid or duplicate repository identity")
+            seen_ids.add(identifier)
+        for key in ("stars", "forks"):
+            metric(row.get(key))
+        for key in ("fork", "archived"):
+            if row.get(key) is not None and type(row[key]) is not bool:
+                raise ValueError("portfolio: invalid repository status")
+    missing = portfolio.get("missing_repositories", [])
+    if not isinstance(missing, list) or any(not isinstance(repo, str) or repo.lower() not in identities or repo.lower() in seen for repo in missing):
+        raise ValueError("portfolio: invalid missing-repository coverage")
+    for field in ("available", "stale"):
+        if type(portfolio.get(field)) is not bool:
+            raise ValueError("portfolio: invalid collection status")
+    days = set()
+    for snapshot in portfolio.get("snapshots", []):
+        date.fromisoformat(snapshot["date"])
+        if snapshot["date"] in days:
+            raise ValueError("portfolio: duplicate daily observation")
+        days.add(snapshot["date"])
+        for repo in snapshot.get("members", []):
+            if repo.lower() not in identities:
+                raise ValueError("portfolio: historical member outside current public scope")
+        for repo, values in snapshot.get("repositories", {}).items():
+            if repo.lower() not in identities:
+                raise ValueError("portfolio: historical repository outside current public scope")
+            metric(values.get("stars"))
+            metric(values.get("forks"))
+
+
 def validate_data(projects: dict, contributions: dict, history: dict, config: dict) -> None:
     allowlist = {p["repository"] for p in config["projects"] + config.get("legacy_projects", [])}
     rows = projects.get("projects", [])

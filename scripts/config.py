@@ -21,6 +21,12 @@ def validate_config(value: dict) -> None:
     profile = value.get("profile", {})
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9-]{0,38}", profile.get("username", "")):
         raise ValueError("config: invalid public profile username")
+    overview = value.get("overview", {})
+    if not isinstance(overview, dict) or overview.get("scope", "configured") not in {"configured", "public_owned_plus_configured"}:
+        raise ValueError("config: unknown overview scope")
+    for field in ("include_archived", "include_forks"):
+        if field in overview and type(overview[field]) is not bool:
+            raise ValueError(f"config: overview.{field} must be boolean")
     repositories, slugs = set(), set()
     projects = value.get("projects")
     if not isinstance(projects, list) or not projects:

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from datetime import datetime, timedelta
+from copy import deepcopy
 
 
 def metric_is_stale(row: dict, metric: str) -> bool:
@@ -84,4 +85,56 @@ def summarize(projects_doc: dict, history_doc: dict, contributions_doc: dict,
             points = [dict(p, source="reconstructed-retained") for p in reconstructed.get("points", [])]
         sparklines[name] = points
     result["star_sparklines"] = sparklines
+    return result
+
+
+def apply_portfolio(summary: dict, portfolio_doc: dict, config: dict, now: datetime) -> dict:
+    """Override adoption totals only; selected-project metrics keep their scope.
+
+    An unavailable catalog must never silently fall back to four featured-card
+    totals. Portfolio comparisons require an identical immutable member key.
+    """
+    from .portfolio import SCOPE, membership_key
+    result = deepcopy(summary)
+    if config.get("overview", {}).get("scope", "configured") != SCOPE:
+        return result
+    result["portfolio_scope"] = SCOPE
+    available = portfolio_doc.get("available") is True
+    rows = [row for row in portfolio_doc.get("repositories", []) if row.get("public") is True]
+    expected = portfolio_doc.get("expected_repositories", [row["repository"] for row in rows])
+    result["repository_count"] = len(rows) if available else None
+    coverage = result.setdefault("coverage", {})
+    for metric in ("stars", "forks"):
+        values = [row[metric] for row in rows if type(row.get(metric)) is int and row[metric] >= 0]
+        complete = available and len(values) == len(expected)
+        result[metric] = (sum(values) if values or not expected else None) if available else None
+        coverage[metric] = {"covered": len(values) if available else 0, "expected": len(expected),
+                            "complete": complete, "available": available,
+                            "stale": sum(1 for row in rows if metric_is_stale(row, metric))}
+    coverage["repository_count"] = {"covered": len(rows) if available else 0,
+                                    "expected": len(expected), "available": available,
+                                    "complete": available and len(rows) == len(expected)}
+    by_name = {row["repository"].casefold(): row for row in rows}
+    current_key = portfolio_doc.get("scope_key") or membership_key(expected)
+    for days in (7, 30, 90, 365):
+        target = now.date() - timedelta(days=days)
+        eligible = [snapshot for snapshot in portfolio_doc.get("snapshots", [])
+                    if snapshot.get("scope_key") == current_key
+                    and abs((datetime.fromisoformat(snapshot["date"]).date() - target).days) <= 1]
+        baseline = min(eligible, key=lambda s: abs((datetime.fromisoformat(s["date"]).date() - target).days)) if eligible else None
+        delta = result.setdefault("deltas", {}).setdefault(str(days), {})
+        for metric in ("stars", "forks"):
+            delta[metric] = None
+            if not available or not coverage[metric]["complete"] or not baseline:
+                continue
+            previous = {name.casefold(): values for name, values in baseline.get("repositories", {}).items()}
+            changes = []
+            for name in expected:
+                row = by_name.get(name.casefold(), {})
+                old = previous.get(name.casefold(), {}).get(metric)
+                if metric_is_stale(row, metric) or type(old) is not int or type(row.get(metric)) is not int:
+                    break
+                changes.append(row[metric] - old)
+            if len(changes) == len(expected):
+                delta[metric] = sum(changes)
     return result

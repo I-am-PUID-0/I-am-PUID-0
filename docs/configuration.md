@@ -7,8 +7,10 @@ entry; no new renderer is required.
 | Setting | Meaning |
 | --- | --- |
 | `profile` | Public account name, documentation, Sponsors, and verified Discord links |
+| `overview.scope` | `public_owned_plus_configured` totals all public repositories owned by the profile account, plus explicitly included shared projects; `configured` totals only opted-in registry entries |
+| `overview.include_archived`, `overview.include_forks` | Include archived repositories and forks in the owned public portfolio; both are enabled |
 | `projects` | Ordered explicit allowlist of active projects; ownership is preserved |
-| `legacy_projects` | Archived context, excluded from totals unless deliberately configured |
+| `legacy_projects` | Archived context, included in configured project metrics when opted in |
 | `slug` | Unique lower-case asset filename identifier |
 | `display_name`, `description`, `role` | Reviewed copy, independent of changing repository descriptions |
 | `featured`, `flagship` | Card visibility and DUMB emphasis |
@@ -28,6 +30,20 @@ entry; no new renderer is required.
 Repository entries require `repository`, `slug`, `display_name`, `role`, and
 `description`. Registry order controls card order. An external-owner repository
 is explicitly supported; dmbdb remains attributed to `nicocapalbo`.
+
+The overview is separate from featured cards: stars/forks cover the complete
+public portfolio, while cards remain the four explicitly featured projects.
+Forks contribute their own repository counters, never their upstream's totals.
+Docker pulls cover configured images; contributor counts cover opted-in detailed
+projects, including the three archived projects. Compact tile labels show those
+narrower scopes. No new explanatory paragraphs are added to the profile.
+
+[data/portfolio.json](../data/portfolio.json) records the public catalog, source
+freshness, and independent daily star/fork observations. Successful complete
+enumeration removes repositories that are no longer public or owned by the
+account; collection failures retain the prior catalog as cached data. Portfolio
+comparisons require the same repository membership, so expanding the displayed
+scope is not reported as stars gained.
 
 GitHub schedules are static workflow metadata: when changing refresh frequency,
 update both `refresh.cron` and the schedule in

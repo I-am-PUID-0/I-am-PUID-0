@@ -7,7 +7,7 @@ import unittest
 import yaml
 
 from scripts.config import load_config, validate_config, validate_url
-from scripts.io import atomic_write, read_json, validate_data, validate_outputs
+from scripts.io import atomic_write, read_json, validate_data, validate_outputs, validate_portfolio
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -45,6 +45,13 @@ class ConfigurationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate_url("https://localhost/secret", {"dumbarr.com"})
 
+    def test_overview_scope_is_explicit_and_typed(self):
+        config = deepcopy(self.config)
+        for overview in ({"scope": "all_private"}, {"scope": "public_owned_plus_configured", "include_forks": "yes"}):
+            config["overview"] = overview
+            with self.assertRaises(ValueError):
+                validate_config(config)
+
     def test_workflow_schedule_matches_configuration_and_is_nonrecursive(self):
         # BaseLoader avoids YAML 1.1 interpreting the GitHub 'on' key as boolean.
         workflow = yaml.load((ROOT / ".github/workflows/refresh-profile.yml").read_text(), Loader=yaml.BaseLoader)
@@ -75,6 +82,29 @@ class ConfigurationTests(unittest.TestCase):
 
 
 class OutputTests(unittest.TestCase):
+    def test_portfolio_validator_limits_owner_and_explicit_external_scope(self):
+        config = load_config(ROOT / "config.yaml")
+        config["profile"]["username"] = "example"
+        portfolio = {"schema_version": 1, "owner": "example", "available": True, "stale": False,
+                     "expected_repositories": ["example/public", "nicocapalbo/dmbdb"],
+                     "missing_repositories": ["nicocapalbo/dmbdb"],
+                     "repositories": [{"repository": "example/public", "public": True, "stars": 12, "forks": 2}],
+                     "snapshots": [{"date": "2026-12-17", "members": ["example/public"],
+                                    "repositories": {"example/public": {"stars": 12, "forks": 2}}}]}
+        validate_portfolio(portfolio, config)
+        for change in ("wrong_owner", "private", "unconfigured_external", "old_private_history"):
+            bad = deepcopy(portfolio)
+            if change == "wrong_owner":
+                bad["owner"] = "someone-else"
+            elif change == "private":
+                bad["repositories"][0]["public"] = False
+            elif change == "unconfigured_external":
+                bad["expected_repositories"].append("someone-else/private")
+            else:
+                bad["snapshots"][0]["repositories"]["example/no-longer-public"] = {"stars": 30, "forks": 4}
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                validate_portfolio(bad, config)
+
     def test_atomic_writer_validates_everything_before_mutating(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

@@ -159,11 +159,16 @@ def overview(config: dict, p: dict, mobile: bool, records: list[dict], summary: 
             contributors.update(r["contributors"])
     docker = [by_repo.get(r["repository"], {}).get("docker_pulls") for r in active if r.get("docker_repository")]
     pulls = sum(docker) if docker and all(isinstance(v, int) for v in docker) else None
-    metrics = [("STARS", "stars", summary.get("stars", total("stars"))), ("FORKS", "forks", summary.get("forks", total("forks"))), ("DOCKER PULLS", "docker_pulls", summary.get("docker_pulls", pulls)), ("CONTRIBUTORS", "unique_contributors", summary.get("unique_contributors", len(contributors) if complete else None))]
+    portfolio_mode = summary.get("portfolio_scope",config.get("overview",{}).get("scope")) == "public_owned_plus_configured"
+    stars = summary.get("stars") if portfolio_mode else summary.get("stars",total("stars"))
+    forks = summary.get("forks") if portfolio_mode else summary.get("forks",total("forks"))
+    metrics = [("STARS", "stars", stars), ("FORKS", "forks", forks), ("DOCKER PULLS", "docker_pulls", summary.get("docker_pulls", pulls)), ("PROJECT CONTRIBUTORS", "unique_contributors", summary.get("unique_contributors", len(contributors) if complete else None))]
     coverage = summary.get("coverage", {})
     w, h = (480, 246) if mobile else (900, 170)
     body = text(24, 30, "01 / PROJECT SIGNAL", 10, "cyan label")
-    body += text(w-24, 30, f"{len(active)} PROJECTS", 9, "muted", 'text-anchor="end"')
+    repository_count = summary.get("repository_count")
+    heading = (f"{repository_count} PUBLIC REPOS" if type(repository_count) is int else "PUBLIC PORTFOLIO") if portfolio_mode else f"{len(active)} PROJECTS"
+    body += text(w-24, 30, heading, 9, "muted", 'text-anchor="end"')
     for i, (label, key, value) in enumerate(metrics):
         x = 25 + (i % 2) * 232 if mobile else 26 + i * 221
         y = 83 + (i // 2) * 79 if mobile else 83
@@ -172,14 +177,27 @@ def overview(config: dict, p: dict, mobile: bool, records: list[dict], summary: 
             status["stale"] = sum(metric_is_stale(row,"contributor_count") for row in scoped)
         incomplete = status.get("complete") is False
         display = number(value) + ("+" if incomplete and value is not None else "")
-        body += text(x, y, display, 29, extra='font-weight="600"') + text(x, y + 23, label, 15 if mobile else 9, "muted label")
+        label_size = (13 if key == "unique_contributors" else 15) if mobile else 9
+        body += text(x, y, display, 29, extra='font-weight="600"') + text(x, y + 23, label, label_size, "muted label")
         notes = []
+        scope = ""
+        if key in ("docker_pulls","unique_contributors"):
+            expected = status.get("expected",len(docker) if key == "docker_pulls" else len(active))
+            count = f'{status.get("covered",0)}/{expected}' if incomplete else str(expected)
+            noun = "image" if key == "docker_pulls" else "project"
+            scope = count + " " + noun + ("" if expected == 1 else "s")
+            notes.append(scope)
         if incomplete:
-            notes.append(f'{status.get("covered",0)}/{status.get("expected",0)} repos · partial')
+            notes.append("partial" if scope else f'{status.get("covered",0)}/{status.get("expected",0)} repos · partial')
         if status.get("stale"):
-            notes.append(f'{status["stale"]} cached')
+            notes.append("cached" if scope else f'{status["stale"]} cached')
         if notes:
-            body += text(x, y+40, " · ".join(notes), 11 if mobile else 9, "amber")
+            note_text = " · ".join(notes)
+            if mobile and len(note_text) > 28 and scope:
+                body += text(x,y+40,scope,11,"muted")
+                body += text(x,y+56," · ".join(notes[1:]),11,"amber")
+            else:
+                body += text(x,y+40,note_text,11 if mobile else 9,"amber" if incomplete or status.get("stale") else "muted")
         if not mobile and i < 3:
             body += f'<path class="trace" d="M {x+194} 56 v 51"/>'
     return svg(w, h, "Project stars, forks, Docker pulls, and contributors", body, p, config)

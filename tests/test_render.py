@@ -29,7 +29,7 @@ class RenderTests(unittest.TestCase):
         self.root = Path(tempfile.gettempdir()) / "profile-render-test-no-destination"
 
     def outputs(self):
-        return render(self.config,self.projects,self.contributions,self.history,{},self.root)
+        return render(self.config,self.projects,self.contributions,self.history,getattr(self,"summary",{}),self.root)
 
     def test_native_svg_and_both_mobile_themes(self):
         outputs = self.outputs()
@@ -188,6 +188,51 @@ class RenderTests(unittest.TestCase):
         paths=[node for node in activity.iter("{http://www.w3.org/2000/svg}path") if "signal" in node.attrib.get("class","")]
         self.assertEqual(1,len(paths))
         self.assertIn("L ",paths[0].attrib["d"])
+
+    def test_public_portfolio_totals_keep_selected_metrics_scoped(self):
+        self.summary={"portfolio_scope":"public_owned_plus_configured","repository_count":33,
+                      "stars":1292,"forks":87,"docker_pulls":123456,"unique_contributors":11,
+                      "coverage":{"docker_pulls":{"expected":3,"covered":3,"complete":True},
+                                  "unique_contributors":{"expected":7,"covered":7,"complete":True}}}
+        outputs=self.outputs()
+        panel=outputs["assets/dark/overview.svg"]
+        for content in ("33 PUBLIC REPOS",">1,292<",">87<","DOCKER PULLS","3 images","PROJECT CONTRIBUTORS","7 projects"):
+            self.assertIn(content,panel)
+        self.assertIn(">10<",outputs["assets/dark/project-bridge.svg"])
+        self.assertEqual(3,sum(name.startswith("assets/dark/project-") and "-mobile" not in name for name in outputs))
+
+    def test_missing_public_portfolio_totals_never_fall_back_to_selected_totals(self):
+        self.config["overview"]={"scope":"public_owned_plus_configured"}
+        panel=self.outputs()["assets/dark/overview.svg"]
+        self.assertIn("PUBLIC PORTFOLIO",panel)
+        self.assertNotIn(">33<",panel)  # selected stars must not masquerade as portfolio stars
+        self.assertNotIn(">12<",panel)  # likewise selected forks
+        root=ET.fromstring(panel)
+        values=[node.text for node in root.iter("{http://www.w3.org/2000/svg}text") if node.attrib.get("font-size")=="29"]
+        self.assertEqual(["—","—"],values[:2])
+
+    def test_configured_overview_scope_is_unchanged(self):
+        self.config["overview"]={"scope":"configured"}
+        panel=self.outputs()["assets/dark/overview.svg"]
+        self.assertIn("3 PROJECTS",panel)
+        self.assertNotIn("PUBLIC REPOS",panel)
+        self.assertIn(">33<",panel)
+        self.assertIn(">12<",panel)
+        self.assertIn("1 image",panel)
+        self.assertIn("3 projects",panel)
+
+    def test_portfolio_mobile_scope_labels_and_wrapped_status_fit(self):
+        self.summary={"portfolio_scope":"public_owned_plus_configured","repository_count":33,
+                      "stars":1292,"forks":87,"docker_pulls":123456,"unique_contributors":11,
+                      "coverage":{"docker_pulls":{"expected":3,"covered":2,"complete":False,"stale":1},
+                                  "unique_contributors":{"expected":7,"covered":6,"complete":False,"stale":2}}}
+        self.test_text_has_sufficient_horizontal_bounds()
+        self.test_text_blocks_do_not_overlap()
+        for theme in ("dark","light"):
+            panel=self.outputs()[f"assets/{theme}/overview-mobile.svg"]
+            self.assertIn("2/3 images",panel)
+            self.assertIn("6/7 projects",panel)
+            self.assertIn("partial · cached",panel)
 
 
 if __name__ == "__main__":

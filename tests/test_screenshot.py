@@ -100,6 +100,7 @@ class ScreenshotTests(unittest.TestCase):
 class ColdScreenshotIntegrationTests(unittest.TestCase):
     def test_first_screenshot_failure_hides_image_in_effective_render_configuration(self):
         config = load_config(ROOT / "config.yaml")
+        config["overview"] = {"scope": "configured"}
         config["screenshot"]["enabled"] = True
         project_doc = {"schema_version": 1, "updated_at": "2026-12-16T12:00:00+00:00", "projects": []}
         captured = {}
