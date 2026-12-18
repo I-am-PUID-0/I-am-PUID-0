@@ -73,7 +73,7 @@
       "stars": null
     }
   },
-  "docker_pulls": 440051,
+  "docker_pulls": 440662,
   "forks": 87,
   "portfolio_scope": "public_owned_plus_configured",
   "public_commits": 1835,
@@ -112,7 +112,7 @@
       {
         "date": "2026-12-18",
         "source": "snapshot",
-        "stars": 532
+        "stars": 531
       }
     ],
     "I-am-PUID-0/NeutArr": [
@@ -201,7 +201,7 @@
       }
     ]
   },
-  "stars": 1292,
+  "stars": 1291,
   "unique_contributors": 15,
-  "updated_at": "2026-12-18T12:24:49+00:00"
+  "updated_at": "2026-12-18T18:22:46+00:00"
 }
