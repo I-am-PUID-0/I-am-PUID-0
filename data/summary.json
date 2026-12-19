@@ -73,8 +73,8 @@
       "stars": null
     }
   },
-  "docker_pulls": 442489,
-  "forks": 87,
+  "docker_pulls": 443049,
+  "forks": 88,
   "portfolio_scope": "public_owned_plus_configured",
   "public_commits": 1834,
   "releases_30d": 8,
@@ -238,5 +238,5 @@
   },
   "stars": 1292,
   "unique_contributors": 15,
-  "updated_at": "2026-12-19T12:22:38+00:00"
+  "updated_at": "2026-12-19T18:21:15+00:00"
 }
