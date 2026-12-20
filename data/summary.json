@@ -17,7 +17,7 @@
       "complete": true,
       "covered": 33,
       "expected": 33,
-      "stale": 33
+      "stale": 0
     },
     "releases_30d": {
       "complete": true,
@@ -35,7 +35,7 @@
       "complete": true,
       "covered": 33,
       "expected": 33,
-      "stale": 33
+      "stale": 0
     },
     "unique_contributors": {
       "complete": true,
@@ -73,10 +73,10 @@
       "stars": null
     }
   },
-  "docker_pulls": 444832,
+  "docker_pulls": 445480,
   "forks": 88,
   "portfolio_scope": "public_owned_plus_configured",
-  "public_commits": 1834,
+  "public_commits": 1844,
   "releases_30d": 8,
   "repository_count": 33,
   "schema_version": 1,
@@ -273,5 +273,5 @@
   },
   "stars": 1292,
   "unique_contributors": 15,
-  "updated_at": "2026-12-20T12:22:52+00:00"
+  "updated_at": "2026-12-20T18:21:59+00:00"
 }
