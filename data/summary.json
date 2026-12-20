@@ -73,7 +73,7 @@
       "stars": null
     }
   },
-  "docker_pulls": 443049,
+  "docker_pulls": 443673,
   "forks": 88,
   "portfolio_scope": "public_owned_plus_configured",
   "public_commits": 1834,
@@ -101,6 +101,11 @@
         "date": "2026-12-19",
         "source": "snapshot",
         "stars": 302
+      },
+      {
+        "date": "2026-12-20",
+        "source": "snapshot",
+        "stars": 302
       }
     ],
     "I-am-PUID-0/DUMB": [
@@ -121,6 +126,11 @@
       },
       {
         "date": "2026-12-19",
+        "source": "snapshot",
+        "stars": 531
+      },
+      {
+        "date": "2026-12-20",
         "source": "snapshot",
         "stars": 531
       }
@@ -145,6 +155,11 @@
         "date": "2026-12-19",
         "source": "snapshot",
         "stars": 104
+      },
+      {
+        "date": "2026-12-20",
+        "source": "snapshot",
+        "stars": 104
       }
     ],
     "I-am-PUID-0/pd_zurg": [
@@ -165,6 +180,11 @@
       },
       {
         "date": "2026-12-19",
+        "source": "snapshot",
+        "stars": 244
+      },
+      {
+        "date": "2026-12-20",
         "source": "snapshot",
         "stars": 244
       }
@@ -189,6 +209,11 @@
         "date": "2026-12-19",
         "source": "snapshot",
         "stars": 90
+      },
+      {
+        "date": "2026-12-20",
+        "source": "snapshot",
+        "stars": 90
       }
     ],
     "I-am-PUID-0/traefik-proxy-admin": [
@@ -209,6 +234,11 @@
       },
       {
         "date": "2026-12-19",
+        "source": "snapshot",
+        "stars": 9
+      },
+      {
+        "date": "2026-12-20",
         "source": "snapshot",
         "stars": 9
       }
@@ -233,10 +263,15 @@
         "date": "2026-12-19",
         "source": "snapshot",
         "stars": 10
+      },
+      {
+        "date": "2026-12-20",
+        "source": "snapshot",
+        "stars": 10
       }
     ]
   },
   "stars": 1292,
   "unique_contributors": 15,
-  "updated_at": "2026-12-19T18:21:15+00:00"
+  "updated_at": "2026-12-20T00:36:18+00:00"
 }
