@@ -1,6 +1,6 @@
 {
   "available": true,
-  "error": null,
+  "error": "api.github.com HTTP 403; previous valid values retained",
   "expected_repositories": [
     "I-am-PUID-0/core",
     "I-am-PUID-0/DMB",
@@ -48,9 +48,9 @@
       "repository": "I-am-PUID-0/core",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -65,9 +65,9 @@
       "repository": "I-am-PUID-0/DMB",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 302,
@@ -82,9 +82,9 @@
       "repository": "I-am-PUID-0/DMB_Docs",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -99,9 +99,9 @@
       "repository": "I-am-PUID-0/DUMB",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 532,
@@ -116,9 +116,9 @@
       "repository": "I-am-PUID-0/DUMB_docs",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 1,
@@ -133,9 +133,9 @@
       "repository": "I-am-PUID-0/ESP32-POE-ISO",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -150,9 +150,9 @@
       "repository": "I-am-PUID-0/ESP32-POE2",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -167,9 +167,9 @@
       "repository": "I-am-PUID-0/Expandable-6-Channel-ESP32-Energy-Meter",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -184,9 +184,9 @@
       "repository": "I-am-PUID-0/gow",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -201,9 +201,9 @@
       "repository": "I-am-PUID-0/HABeerScales",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -218,9 +218,9 @@
       "repository": "I-am-PUID-0/homeassistant-mostly_default_config",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -235,9 +235,9 @@
       "repository": "I-am-PUID-0/I-am-PUID-0",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -252,9 +252,9 @@
       "repository": "I-am-PUID-0/IoTaWatt",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -269,9 +269,9 @@
       "repository": "I-am-PUID-0/LocalDot",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -286,9 +286,9 @@
       "repository": "I-am-PUID-0/Mediux-Posters",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -303,9 +303,9 @@
       "repository": "I-am-PUID-0/NeutArr",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 104,
@@ -320,9 +320,9 @@
       "repository": "I-am-PUID-0/OurBrewbot",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -337,9 +337,9 @@
       "repository": "I-am-PUID-0/pd_zurg",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 244,
@@ -354,9 +354,9 @@
       "repository": "I-am-PUID-0/pdrcrd",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 90,
@@ -371,9 +371,9 @@
       "repository": "I-am-PUID-0/phalanx_db_hyperswarm",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -388,9 +388,9 @@
       "repository": "I-am-PUID-0/PlaatoKegHub",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -405,9 +405,9 @@
       "repository": "I-am-PUID-0/plex-postgresql",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -422,9 +422,9 @@
       "repository": "I-am-PUID-0/PLFM_RADAR",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -439,9 +439,9 @@
       "repository": "I-am-PUID-0/ProxmoxVE",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -456,9 +456,9 @@
       "repository": "I-am-PUID-0/ProxmoxVED",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -473,9 +473,9 @@
       "repository": "I-am-PUID-0/retrobios",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 1,
@@ -490,9 +490,9 @@
       "repository": "I-am-PUID-0/Tdarr_Plugins",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -507,9 +507,9 @@
       "repository": "I-am-PUID-0/traefik-proxy-admin",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 9,
@@ -524,9 +524,9 @@
       "repository": "I-am-PUID-0/wolf",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -541,9 +541,9 @@
       "repository": "I-am-PUID-0/wolf-den",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -558,9 +558,9 @@
       "repository": "I-am-PUID-0/wolf-hotkeyd",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -575,9 +575,9 @@
       "repository": "I-am-PUID-0/wolf-ui",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 0,
@@ -592,9 +592,9 @@
       "repository": "nicocapalbo/dmbdb",
       "sources": {
         "metadata": {
-          "error": null,
+          "error": "api.github.com HTTP 403; previous valid values retained",
           "fetched_at": "2026-12-22T12:24:55+00:00",
-          "stale": false
+          "stale": true
         }
       },
       "stars": 10,
@@ -1643,6 +1643,6 @@
       "scope_key": "8a400e9267896ee5edee5f0790eed958c236612edd0179213e3975294c5f5920"
     }
   ],
-  "stale": false,
+  "stale": true,
   "updated_at": "2026-12-22T12:24:55+00:00"
 }
