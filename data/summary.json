@@ -59,10 +59,10 @@
       "stars": null
     },
     "7": {
-      "contributor_count": null,
-      "docker_pulls": null,
+      "contributor_count": 0,
+      "docker_pulls": 12812,
       "forks": null,
-      "release_count": null,
+      "release_count": 0,
       "stars": null
     },
     "90": {
@@ -73,10 +73,10 @@
       "stars": null
     }
   },
-  "docker_pulls": 448105,
+  "docker_pulls": 448753,
   "forks": 88,
   "portfolio_scope": "public_owned_plus_configured",
-  "public_commits": 1868,
+  "public_commits": 1873,
   "releases_30d": 8,
   "repository_count": 33,
   "schema_version": 1,
@@ -111,6 +111,11 @@
         "date": "2026-12-21",
         "source": "snapshot",
         "stars": 302
+      },
+      {
+        "date": "2026-12-22",
+        "source": "snapshot",
+        "stars": 302
       }
     ],
     "I-am-PUID-0/DUMB": [
@@ -141,6 +146,11 @@
       },
       {
         "date": "2026-12-21",
+        "source": "snapshot",
+        "stars": 532
+      },
+      {
+        "date": "2026-12-22",
         "source": "snapshot",
         "stars": 532
       }
@@ -175,6 +185,11 @@
         "date": "2026-12-21",
         "source": "snapshot",
         "stars": 104
+      },
+      {
+        "date": "2026-12-22",
+        "source": "snapshot",
+        "stars": 104
       }
     ],
     "I-am-PUID-0/pd_zurg": [
@@ -205,6 +220,11 @@
       },
       {
         "date": "2026-12-21",
+        "source": "snapshot",
+        "stars": 244
+      },
+      {
+        "date": "2026-12-22",
         "source": "snapshot",
         "stars": 244
       }
@@ -239,6 +259,11 @@
         "date": "2026-12-21",
         "source": "snapshot",
         "stars": 90
+      },
+      {
+        "date": "2026-12-22",
+        "source": "snapshot",
+        "stars": 90
       }
     ],
     "I-am-PUID-0/traefik-proxy-admin": [
@@ -269,6 +294,11 @@
       },
       {
         "date": "2026-12-21",
+        "source": "snapshot",
+        "stars": 9
+      },
+      {
+        "date": "2026-12-22",
         "source": "snapshot",
         "stars": 9
       }
@@ -303,10 +333,15 @@
         "date": "2026-12-21",
         "source": "snapshot",
         "stars": 10
+      },
+      {
+        "date": "2026-12-22",
+        "source": "snapshot",
+        "stars": 10
       }
     ]
   },
   "stars": 1293,
   "unique_contributors": 15,
-  "updated_at": "2026-12-21T18:22:12+00:00"
+  "updated_at": "2026-12-22T00:36:42+00:00"
 }
