@@ -1,13 +1,13 @@
 {
   "dark": {
     "caption": "DUMB Service Dashboard",
-    "sha256": "d02491298f12136708de7eacafed4512d7e048cabc84b1717c62b512d66da65b",
+    "sha256": "13afaa598136b306628d7e163ae9d1ad10a91c924761f4b45cf3bdfe71970e04",
     "status": "current",
     "url": "https://dumbarr.com/assets/images/guides/showcase/preview/dark.webp"
   },
   "light": {
     "caption": "DUMB Service Dashboard",
-    "sha256": "e332f81495d34eec17c672800c05b4b85fb2b10cf97fac3371470ae6c0e48962",
+    "sha256": "df6a73be0dcbe799bbc80f41da6f4a5eec8392b9f667fe6b93d6eb996cb29e79",
     "status": "current",
     "url": "https://dumbarr.com/assets/images/guides/showcase/preview/light.webp"
   },
