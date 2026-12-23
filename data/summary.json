@@ -17,7 +17,7 @@
       "complete": true,
       "covered": 33,
       "expected": 33,
-      "stale": 33
+      "stale": 0
     },
     "releases_30d": {
       "complete": true,
@@ -35,7 +35,7 @@
       "complete": true,
       "covered": 33,
       "expected": 33,
-      "stale": 33
+      "stale": 0
     },
     "unique_contributors": {
       "complete": true,
@@ -60,10 +60,10 @@
     },
     "7": {
       "contributor_count": 1,
-      "docker_pulls": 14553,
-      "forks": null,
+      "docker_pulls": 15207,
+      "forks": 1,
       "release_count": 0,
-      "stars": null
+      "stars": 1
     },
     "90": {
       "contributor_count": null,
@@ -73,10 +73,10 @@
       "stars": null
     }
   },
-  "docker_pulls": 450494,
+  "docker_pulls": 451148,
   "forks": 88,
   "portfolio_scope": "public_owned_plus_configured",
-  "public_commits": 1873,
+  "public_commits": 1883,
   "releases_30d": 8,
   "repository_count": 33,
   "schema_version": 1,
@@ -116,6 +116,11 @@
         "date": "2026-12-22",
         "source": "snapshot",
         "stars": 302
+      },
+      {
+        "date": "2026-12-23",
+        "source": "snapshot",
+        "stars": 302
       }
     ],
     "I-am-PUID-0/DUMB": [
@@ -151,6 +156,11 @@
       },
       {
         "date": "2026-12-22",
+        "source": "snapshot",
+        "stars": 532
+      },
+      {
+        "date": "2026-12-23",
         "source": "snapshot",
         "stars": 532
       }
@@ -190,6 +200,11 @@
         "date": "2026-12-22",
         "source": "snapshot",
         "stars": 104
+      },
+      {
+        "date": "2026-12-23",
+        "source": "snapshot",
+        "stars": 104
       }
     ],
     "I-am-PUID-0/pd_zurg": [
@@ -225,6 +240,11 @@
       },
       {
         "date": "2026-12-22",
+        "source": "snapshot",
+        "stars": 244
+      },
+      {
+        "date": "2026-12-23",
         "source": "snapshot",
         "stars": 244
       }
@@ -264,6 +284,11 @@
         "date": "2026-12-22",
         "source": "snapshot",
         "stars": 90
+      },
+      {
+        "date": "2026-12-23",
+        "source": "snapshot",
+        "stars": 90
       }
     ],
     "I-am-PUID-0/traefik-proxy-admin": [
@@ -299,6 +324,11 @@
       },
       {
         "date": "2026-12-22",
+        "source": "snapshot",
+        "stars": 9
+      },
+      {
+        "date": "2026-12-23",
         "source": "snapshot",
         "stars": 9
       }
@@ -338,10 +368,15 @@
         "date": "2026-12-22",
         "source": "snapshot",
         "stars": 10
+      },
+      {
+        "date": "2026-12-23",
+        "source": "snapshot",
+        "stars": 10
       }
     ]
   },
   "stars": 1293,
   "unique_contributors": 16,
-  "updated_at": "2026-12-22T18:23:19+00:00"
+  "updated_at": "2026-12-23T00:37:19+00:00"
 }
