@@ -34,7 +34,7 @@ Most of my projects revolve around self-hosting, automation, infrastructure, and
   <img src="assets/dark/project-dumb.svg" alt="DUMB — Creator and maintainer" width="100%">
 </picture>
 
-[Repository](https://github.com/I-am-PUID-0/DUMB) · [Releases](https://github.com/I-am-PUID-0/DUMB/releases) · [Documentation](https://dumbarr.com/) · [Docker Hub](https://hub.docker.com/r/iampuid0/dumb) · [Last completed CI](https://github.com/I-am-PUID-0/DUMB/actions/runs/51428394363)
+[Repository](https://github.com/I-am-PUID-0/DUMB) · [Releases](https://github.com/I-am-PUID-0/DUMB/releases) · [Documentation](https://dumbarr.com/) · [Docker Hub](https://hub.docker.com/r/iampuid0/dumb) · [Last completed CI](https://github.com/I-am-PUID-0/DUMB/actions/runs/51511751402)
 
 <details>
 <summary>Inside DUMB — dashboard preview</summary>
@@ -54,7 +54,7 @@ Most of my projects revolve around self-hosting, automation, infrastructure, and
   <img src="assets/dark/project-dmbdb.svg" alt="dmbdb — Owner and primary developer" width="100%">
 </picture>
 
-[Repository](https://github.com/I-am-PUID-0/dmbdb) · [Releases](https://github.com/I-am-PUID-0/dmbdb/releases) · [Documentation](https://dumbarr.com/frontend/) · [Last completed CI](https://github.com/I-am-PUID-0/dmbdb/actions/runs/51241749390)
+[Repository](https://github.com/I-am-PUID-0/dmbdb) · [Releases](https://github.com/I-am-PUID-0/dmbdb/releases) · [Documentation](https://dumbarr.com/frontend/) · [Last completed CI](https://github.com/I-am-PUID-0/dmbdb/actions/runs/51511759327)
 
 <picture>
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/dark/project-neutarr-mobile.svg">
@@ -130,4 +130,4 @@ Please consider supporting the upstream developers whose projects make much of t
   <img src="assets/dark/footer.svg" alt="System online. Automation enabled. Resistance bypassed." width="100%">
 </picture>
 
-Updated **2026-12-24 03:26 UTC** · [How this profile works](docs/architecture.md)
+Updated **2026-12-24 06:28 UTC** · [How this profile works](docs/architecture.md)
