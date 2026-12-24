@@ -26,7 +26,7 @@ render-only to recover. Actions never commits a tree that fails validation.
 
 - Overview stars/forks describe **all public repositories owned by the profile
   account**, including archived work and forks, plus explicitly included shared
-  projects such as `nicocapalbo/dmbdb`. Fork counters come from the fork itself,
+  projects. Fork counters come from the fork itself,
   not its upstream. Featured cards remain an independent explicit registry.
 - Contributors and Docker pulls describe configured projects/images; their
   narrower scopes are labeled on the overview tiles.

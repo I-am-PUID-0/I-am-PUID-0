@@ -1012,7 +1012,7 @@
         "scope": "Configured CI workflow",
         "status": "success",
         "updated_at": "2026-12-12T14:25:27Z",
-        "url": "https://github.com/nicocapalbo/dmbdb/actions/runs/48983826719"
+        "url": "https://github.com/I-am-PUID-0/dmbdb/actions/runs/48983826719"
       },
       "contributor_count": 3,
       "contributors": [
@@ -1027,882 +1027,882 @@
       "public": true,
       "releases": [
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.93.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.93.0",
           "name": "v1.93.0",
           "prerelease": false,
           "published_at": "2026-12-12T14:10:30Z",
           "tag_name": "v1.93.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.92.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.92.1",
           "name": "v1.92.1",
           "prerelease": false,
           "published_at": "2026-12-01T22:03:43Z",
           "tag_name": "v1.92.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.92.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.92.0",
           "name": "v1.92.0",
           "prerelease": false,
           "published_at": "2026-11-30T23:01:41Z",
           "tag_name": "v1.92.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.91.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.91.0",
           "name": "v1.91.0",
           "prerelease": false,
           "published_at": "2026-11-09T20:10:37Z",
           "tag_name": "v1.91.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.90.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.90.0",
           "name": "v1.90.0",
           "prerelease": false,
           "published_at": "2026-10-14T11:44:35Z",
           "tag_name": "v1.90.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.89.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.89.0",
           "name": "v1.89.0",
           "prerelease": false,
           "published_at": "2026-10-13T14:22:22Z",
           "tag_name": "v1.89.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.88.3",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.88.3",
           "name": "v1.88.3",
           "prerelease": false,
           "published_at": "2026-10-12T22:30:56Z",
           "tag_name": "v1.88.3"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.88.2",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.88.2",
           "name": "v1.88.2",
           "prerelease": false,
           "published_at": "2026-10-12T21:56:22Z",
           "tag_name": "v1.88.2"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.88.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.88.1",
           "name": "v1.88.1",
           "prerelease": false,
           "published_at": "2026-09-10T18:47:48Z",
           "tag_name": "v1.88.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.88.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.88.0",
           "name": "v1.88.0",
           "prerelease": false,
           "published_at": "2026-08-22T15:45:45Z",
           "tag_name": "v1.88.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.87.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.87.0",
           "name": "v1.87.0",
           "prerelease": false,
           "published_at": "2026-08-20T19:32:03Z",
           "tag_name": "v1.87.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.86.2",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.86.2",
           "name": "v1.86.2",
           "prerelease": false,
           "published_at": "2026-08-19T16:15:56Z",
           "tag_name": "v1.86.2"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.86.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.86.1",
           "name": "v1.86.1",
           "prerelease": false,
           "published_at": "2026-08-17T12:39:49Z",
           "tag_name": "v1.86.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.86.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.86.0",
           "name": "v1.86.0",
           "prerelease": false,
           "published_at": "2026-08-14T19:06:19Z",
           "tag_name": "v1.86.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.85.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.85.0",
           "name": "v1.85.0",
           "prerelease": false,
           "published_at": "2026-08-14T02:04:49Z",
           "tag_name": "v1.85.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.84.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.84.0",
           "name": "v1.84.0",
           "prerelease": false,
           "published_at": "2026-08-13T23:19:30Z",
           "tag_name": "v1.84.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.83.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.83.0",
           "name": "v1.83.0",
           "prerelease": false,
           "published_at": "2026-08-13T19:54:54Z",
           "tag_name": "v1.83.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.82.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.82.1",
           "name": "v1.82.1",
           "prerelease": false,
           "published_at": "2026-08-11T16:58:27Z",
           "tag_name": "v1.82.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.82.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.82.0",
           "name": "v1.82.0",
           "prerelease": false,
           "published_at": "2026-08-11T15:23:54Z",
           "tag_name": "v1.82.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.81.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.81.0",
           "name": "v1.81.0",
           "prerelease": false,
           "published_at": "2026-08-10T15:48:51Z",
           "tag_name": "v1.81.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.80.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.80.0",
           "name": "v1.80.0",
           "prerelease": false,
           "published_at": "2026-08-07T16:54:36Z",
           "tag_name": "v1.80.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.79.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.79.0",
           "name": "v1.79.0",
           "prerelease": false,
           "published_at": "2026-08-07T00:34:13Z",
           "tag_name": "v1.79.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.78.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.78.0",
           "name": "v1.78.0",
           "prerelease": false,
           "published_at": "2026-08-05T16:20:38Z",
           "tag_name": "v1.78.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.77.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.77.0",
           "name": "v1.77.0",
           "prerelease": false,
           "published_at": "2026-08-04T18:45:35Z",
           "tag_name": "v1.77.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.76.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.76.0",
           "name": "v1.76.0",
           "prerelease": false,
           "published_at": "2026-08-04T18:14:29Z",
           "tag_name": "v1.76.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.75.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.75.0",
           "name": "v1.75.0",
           "prerelease": false,
           "published_at": "2026-08-04T14:49:31Z",
           "tag_name": "v1.75.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.74.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.74.0",
           "name": "v1.74.0",
           "prerelease": false,
           "published_at": "2026-08-04T14:04:59Z",
           "tag_name": "v1.74.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.73.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.73.0",
           "name": "v1.73.0",
           "prerelease": false,
           "published_at": "2026-08-03T21:50:59Z",
           "tag_name": "v1.73.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.72.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.72.0",
           "name": "v1.72.0",
           "prerelease": false,
           "published_at": "2026-08-03T21:10:58Z",
           "tag_name": "v1.72.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.71.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.71.1",
           "name": "v1.71.1",
           "prerelease": false,
           "published_at": "2026-08-03T20:39:02Z",
           "tag_name": "v1.71.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.71.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.71.0",
           "name": "v1.71.0",
           "prerelease": false,
           "published_at": "2026-08-03T18:34:06Z",
           "tag_name": "v1.71.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.70.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.70.1",
           "name": "v1.70.1",
           "prerelease": false,
           "published_at": "2026-08-01T15:31:22Z",
           "tag_name": "v1.70.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.70.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.70.0",
           "name": "v1.70.0",
           "prerelease": false,
           "published_at": "2026-07-31T19:33:43Z",
           "tag_name": "v1.70.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.69.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.69.0",
           "name": "v1.69.0",
           "prerelease": false,
           "published_at": "2026-07-29T17:05:30Z",
           "tag_name": "v1.69.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.68.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.68.0",
           "name": "v1.68.0",
           "prerelease": false,
           "published_at": "2026-07-27T21:37:17Z",
           "tag_name": "v1.68.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.67.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.67.0",
           "name": "v1.67.0",
           "prerelease": false,
           "published_at": "2026-07-27T15:31:15Z",
           "tag_name": "v1.67.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.66.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.66.0",
           "name": "v1.66.0",
           "prerelease": false,
           "published_at": "2026-07-24T17:02:42Z",
           "tag_name": "v1.66.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.65.2",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.65.2",
           "name": "v1.65.2",
           "prerelease": false,
           "published_at": "2026-07-23T20:15:33Z",
           "tag_name": "v1.65.2"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.65.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.65.1",
           "name": "v1.65.1",
           "prerelease": false,
           "published_at": "2026-07-23T19:41:19Z",
           "tag_name": "v1.65.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.65.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.65.0",
           "name": "v1.65.0",
           "prerelease": false,
           "published_at": "2026-07-23T18:32:40Z",
           "tag_name": "v1.65.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.64.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.64.0",
           "name": "v1.64.0",
           "prerelease": false,
           "published_at": "2026-07-23T16:02:58Z",
           "tag_name": "v1.64.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.63.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.63.1",
           "name": "v1.63.1",
           "prerelease": false,
           "published_at": "2026-07-22T15:38:42Z",
           "tag_name": "v1.63.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.63.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.63.0",
           "name": "v1.63.0",
           "prerelease": false,
           "published_at": "2026-07-21T03:02:55Z",
           "tag_name": "v1.63.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.62.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.62.0",
           "name": "v1.62.0",
           "prerelease": false,
           "published_at": "2026-07-20T18:34:44Z",
           "tag_name": "v1.62.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.61.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.61.0",
           "name": "v1.61.0",
           "prerelease": false,
           "published_at": "2026-07-18T02:22:39Z",
           "tag_name": "v1.61.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.60.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.60.0",
           "name": "v1.60.0",
           "prerelease": false,
           "published_at": "2026-07-17T13:38:42Z",
           "tag_name": "v1.60.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.59.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.59.0",
           "name": "v1.59.0",
           "prerelease": false,
           "published_at": "2026-07-16T16:24:56Z",
           "tag_name": "v1.59.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.58.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.58.0",
           "name": "v1.58.0",
           "prerelease": false,
           "published_at": "2026-07-16T14:56:45Z",
           "tag_name": "v1.58.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.57.2",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.57.2",
           "name": "v1.57.2",
           "prerelease": false,
           "published_at": "2026-07-14T15:08:10Z",
           "tag_name": "v1.57.2"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.57.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.57.1",
           "name": "v1.57.1",
           "prerelease": false,
           "published_at": "2026-07-13T22:07:19Z",
           "tag_name": "v1.57.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.57.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.57.0",
           "name": "v1.57.0",
           "prerelease": false,
           "published_at": "2026-06-18T18:51:38Z",
           "tag_name": "v1.57.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.56.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.56.0",
           "name": "v1.56.0",
           "prerelease": false,
           "published_at": "2026-06-17T16:31:14Z",
           "tag_name": "v1.56.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.55.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.55.0",
           "name": "v1.55.0",
           "prerelease": false,
           "published_at": "2026-06-04T16:21:04Z",
           "tag_name": "v1.55.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.54.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.54.1",
           "name": "v1.54.1",
           "prerelease": false,
           "published_at": "2026-06-03T14:23:23Z",
           "tag_name": "v1.54.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.54.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.54.0",
           "name": "v1.54.0",
           "prerelease": false,
           "published_at": "2026-06-02T19:33:08Z",
           "tag_name": "v1.54.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.53.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.53.0",
           "name": "v1.53.0",
           "prerelease": false,
           "published_at": "2026-05-29T19:18:44Z",
           "tag_name": "v1.53.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.52.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.52.0",
           "name": "v1.52.0",
           "prerelease": false,
           "published_at": "2026-05-29T15:58:36Z",
           "tag_name": "v1.52.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.51.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.51.1",
           "name": "v1.51.1",
           "prerelease": false,
           "published_at": "2026-05-28T16:57:17Z",
           "tag_name": "v1.51.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.51.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.51.0",
           "name": "v1.51.0",
           "prerelease": false,
           "published_at": "2026-05-28T16:12:53Z",
           "tag_name": "v1.51.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.50.3",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.50.3",
           "name": "v1.50.3",
           "prerelease": false,
           "published_at": "2026-04-14T17:14:20Z",
           "tag_name": "v1.50.3"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.50.2",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.50.2",
           "name": "v1.50.2",
           "prerelease": false,
           "published_at": "2026-04-14T16:24:18Z",
           "tag_name": "v1.50.2"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.50.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.50.1",
           "name": "v1.50.1",
           "prerelease": false,
           "published_at": "2026-02-25T13:47:04Z",
           "tag_name": "v1.50.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.50.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.50.0",
           "name": "v1.50.0",
           "prerelease": false,
           "published_at": "2026-02-13T15:53:25Z",
           "tag_name": "v1.50.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.49.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.49.1",
           "name": "v1.49.1",
           "prerelease": false,
           "published_at": "2026-02-13T12:12:03Z",
           "tag_name": "v1.49.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.49.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.49.0",
           "name": "v1.49.0",
           "prerelease": false,
           "published_at": "2026-02-12T20:29:05Z",
           "tag_name": "v1.49.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.48.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.48.0",
           "name": "v1.48.0",
           "prerelease": false,
           "published_at": "2026-02-12T19:01:29Z",
           "tag_name": "v1.48.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.47.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.47.0",
           "name": "v1.47.0",
           "prerelease": false,
           "published_at": "2026-02-11T20:38:10Z",
           "tag_name": "v1.47.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.46.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.46.0",
           "name": "v1.46.0",
           "prerelease": false,
           "published_at": "2026-02-10T20:51:43Z",
           "tag_name": "v1.46.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.45.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.45.0",
           "name": "v1.45.0",
           "prerelease": false,
           "published_at": "2026-02-10T14:35:55Z",
           "tag_name": "v1.45.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.44.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.44.0",
           "name": "v1.44.0",
           "prerelease": false,
           "published_at": "2026-02-09T21:58:06Z",
           "tag_name": "v1.44.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.43.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.43.0",
           "name": "v1.43.0",
           "prerelease": false,
           "published_at": "2026-02-09T15:29:19Z",
           "tag_name": "v1.43.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.42.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.42.0",
           "name": "v1.42.0",
           "prerelease": false,
           "published_at": "2026-02-06T18:58:45Z",
           "tag_name": "v1.42.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.41.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.41.0",
           "name": "v1.41.0",
           "prerelease": false,
           "published_at": "2026-02-05T19:26:22Z",
           "tag_name": "v1.41.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.40.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.40.1",
           "name": "v1.40.1",
           "prerelease": false,
           "published_at": "2026-02-02T11:34:03Z",
           "tag_name": "v1.40.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.40.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.40.0",
           "name": "v1.40.0",
           "prerelease": false,
           "published_at": "2026-01-30T18:13:14Z",
           "tag_name": "v1.40.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.39.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.39.0",
           "name": "v1.39.0",
           "prerelease": false,
           "published_at": "2026-01-29T22:33:49Z",
           "tag_name": "v1.39.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.38.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.38.0",
           "name": "v1.38.0",
           "prerelease": false,
           "published_at": "2026-01-28T13:43:15Z",
           "tag_name": "v1.38.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.37.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.37.0",
           "name": "v1.37.0",
           "prerelease": false,
           "published_at": "2026-01-27T18:26:53Z",
           "tag_name": "v1.37.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.36.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.36.0",
           "name": "v1.36.0",
           "prerelease": false,
           "published_at": "2026-01-26T16:01:39Z",
           "tag_name": "v1.36.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.35.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.35.0",
           "name": "v1.35.0",
           "prerelease": false,
           "published_at": "2026-01-23T21:32:53Z",
           "tag_name": "v1.35.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.34.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.34.0",
           "name": "v1.34.0",
           "prerelease": false,
           "published_at": "2026-01-22T19:14:50Z",
           "tag_name": "v1.34.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.33.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.33.0",
           "name": "v1.33.0",
           "prerelease": false,
           "published_at": "2026-01-21T13:55:51Z",
           "tag_name": "v1.33.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.32.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.32.0",
           "name": "v1.32.0",
           "prerelease": false,
           "published_at": "2026-01-20T16:22:19Z",
           "tag_name": "v1.32.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.31.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.31.0",
           "name": "v1.31.0",
           "prerelease": false,
           "published_at": "2026-01-19T20:08:44Z",
           "tag_name": "v1.31.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.30.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.30.0",
           "name": "v1.30.0",
           "prerelease": false,
           "published_at": "2026-01-13T17:46:22Z",
           "tag_name": "v1.30.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.29.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.29.0",
           "name": "v1.29.0",
           "prerelease": false,
           "published_at": "2026-01-12T21:29:08Z",
           "tag_name": "v1.29.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.28.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.28.0",
           "name": "v1.28.0",
           "prerelease": false,
           "published_at": "2026-01-09T22:21:25Z",
           "tag_name": "v1.28.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.27.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.27.0",
           "name": "v1.27.0",
           "prerelease": false,
           "published_at": "2026-01-09T21:55:38Z",
           "tag_name": "v1.27.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.26.2",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.26.2",
           "name": "v1.26.2",
           "prerelease": false,
           "published_at": "2026-01-08T22:16:06Z",
           "tag_name": "v1.26.2"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.26.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.26.1",
           "name": "v1.26.1",
           "prerelease": false,
           "published_at": "2026-01-08T17:43:23Z",
           "tag_name": "v1.26.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.26.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.26.0",
           "name": "v1.26.0",
           "prerelease": false,
           "published_at": "2026-01-08T14:01:20Z",
           "tag_name": "v1.26.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.25.2",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.25.2",
           "name": "v1.25.2",
           "prerelease": false,
           "published_at": "2026-01-05T13:35:08Z",
           "tag_name": "v1.25.2"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.25.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.25.1",
           "name": "v1.25.1",
           "prerelease": false,
           "published_at": "2026-01-04T20:11:09Z",
           "tag_name": "v1.25.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.25.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.25.0",
           "name": "v1.25.0",
           "prerelease": false,
           "published_at": "2026-01-04T19:37:44Z",
           "tag_name": "v1.25.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.24.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.24.0",
           "name": "v1.24.0",
           "prerelease": false,
           "published_at": "2026-01-03T20:13:23Z",
           "tag_name": "v1.24.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.23.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.23.0",
           "name": "v1.23.0",
           "prerelease": false,
           "published_at": "2026-01-03T00:23:03Z",
           "tag_name": "v1.23.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.22.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.22.0",
           "name": "v1.22.0",
           "prerelease": false,
           "published_at": "2026-01-02T16:02:24Z",
           "tag_name": "v1.22.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.21.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.21.0",
           "name": "v1.21.0",
           "prerelease": false,
           "published_at": "2026-01-01T15:16:58Z",
           "tag_name": "v1.21.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.20.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.20.1",
           "name": "v1.20.1",
           "prerelease": false,
           "published_at": "2026-01-01T13:02:42Z",
           "tag_name": "v1.20.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.20.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.20.0",
           "name": "v1.20.0",
           "prerelease": false,
           "published_at": "2026-01-01T02:29:02Z",
           "tag_name": "v1.20.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.19.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.19.0",
           "name": "v1.19.0",
           "prerelease": false,
           "published_at": "2025-12-31T20:02:31Z",
           "tag_name": "v1.19.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.18.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.18.0",
           "name": "v1.18.0",
           "prerelease": false,
           "published_at": "2025-12-31T18:42:18Z",
           "tag_name": "v1.18.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.17.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.17.0",
           "name": "v1.17.0",
           "prerelease": false,
           "published_at": "2025-12-31T02:34:32Z",
           "tag_name": "v1.17.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.16.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.16.0",
           "name": "v1.16.0",
           "prerelease": false,
           "published_at": "2025-08-27T11:53:26Z",
           "tag_name": "v1.16.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.15.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.15.0",
           "name": "v1.15.0",
           "prerelease": false,
           "published_at": "2025-08-14T19:01:28Z",
           "tag_name": "v1.15.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.14.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.14.0",
           "name": "v1.14.0",
           "prerelease": false,
           "published_at": "2025-07-23T17:04:54Z",
           "tag_name": "v1.14.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.13.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.13.1",
           "name": "v1.13.1",
           "prerelease": false,
           "published_at": "2025-07-12T16:37:47Z",
           "tag_name": "v1.13.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.13.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.13.0",
           "name": "v1.13.0",
           "prerelease": false,
           "published_at": "2025-06-30T16:55:59Z",
           "tag_name": "v1.13.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.12.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.12.0",
           "name": "v1.12.0",
           "prerelease": false,
           "published_at": "2025-06-26T13:11:27Z",
           "tag_name": "v1.12.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.11.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.11.0",
           "name": "v1.11.0",
           "prerelease": false,
           "published_at": "2025-05-20T22:06:43Z",
           "tag_name": "v1.11.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.10.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.10.1",
           "name": "v1.10.1",
           "prerelease": false,
           "published_at": "2025-05-08T22:53:00Z",
           "tag_name": "v1.10.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.10.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.10.0",
           "name": "v1.10.0",
           "prerelease": false,
           "published_at": "2025-05-04T16:21:58Z",
           "tag_name": "v1.10.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.9.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.9.0",
           "name": "v1.9.0",
           "prerelease": false,
           "published_at": "2025-04-29T18:05:45Z",
           "tag_name": "v1.9.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.8.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.8.1",
           "name": "v1.8.1",
           "prerelease": false,
           "published_at": "2025-04-14T15:46:02Z",
           "tag_name": "v1.8.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.8.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.8.0",
           "name": "v1.8.0",
           "prerelease": false,
           "published_at": "2025-04-14T14:16:04Z",
           "tag_name": "v1.8.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.7.2",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.7.2",
           "name": "v1.7.2",
           "prerelease": false,
           "published_at": "2025-03-19T17:34:09Z",
           "tag_name": "v1.7.2"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.7.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.7.1",
           "name": "v1.7.1",
           "prerelease": false,
           "published_at": "2025-03-19T17:02:58Z",
           "tag_name": "v1.7.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.7.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.7.0",
           "name": "v1.7.0",
           "prerelease": false,
           "published_at": "2025-03-18T20:42:58Z",
           "tag_name": "v1.7.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.6.2",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.6.2",
           "name": "v1.6.2",
           "prerelease": false,
           "published_at": "2025-03-15T14:47:04Z",
           "tag_name": "v1.6.2"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.6.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.6.1",
           "name": "v1.6.1",
           "prerelease": false,
           "published_at": "2025-03-15T12:15:16Z",
           "tag_name": "v1.6.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.6.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.6.0",
           "name": "v1.6.0",
           "prerelease": false,
           "published_at": "2025-03-14T23:01:23Z",
           "tag_name": "v1.6.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.5.1",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.5.1",
           "name": "v1.5.1",
           "prerelease": false,
           "published_at": "2025-03-14T20:45:05Z",
           "tag_name": "v1.5.1"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.5.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.5.0",
           "name": "v1.5.0",
           "prerelease": false,
           "published_at": "2025-03-07T17:52:16Z",
           "tag_name": "v1.5.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/dmbdb-v1.4.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/dmbdb-v1.4.0",
           "name": "dmbdb: v1.4.0",
           "prerelease": false,
           "published_at": "2025-03-06T23:29:50Z",
           "tag_name": "dmbdb-v1.4.0"
         },
         {
-          "html_url": "https://github.com/nicocapalbo/dmbdb/releases/tag/v1.1.0",
+          "html_url": "https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.1.0",
           "name": "Release v1.1.0",
           "prerelease": false,
           "published_at": "2025-01-29T20:57:14Z",
           "tag_name": "v1.1.0"
         }
       ],
-      "repository": "nicocapalbo/dmbdb",
+      "repository": "I-am-PUID-0/dmbdb",
       "sources": {
         "github": {
           "error": null,

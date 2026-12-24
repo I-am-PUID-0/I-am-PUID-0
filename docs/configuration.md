@@ -29,7 +29,7 @@ entry; no new renderer is required.
 
 Repository entries require `repository`, `slug`, `display_name`, `role`, and
 `description`. Registry order controls card order. An external-owner repository
-is explicitly supported; dmbdb remains attributed to `nicocapalbo`.
+is supported. Featured projects already in the owned inventory count only once.
 
 The overview is separate from featured cards: stars/forks cover the complete
 public portfolio, while cards remain the four explicitly featured projects.

@@ -16,10 +16,10 @@ class ConfigurationTests(unittest.TestCase):
     def setUp(self):
         self.config = load_config(ROOT / "config.yaml")
 
-    def test_external_owner_is_explicitly_included(self):
-        row = next(p for p in self.config["projects"] if p["repository"] == "nicocapalbo/dmbdb")
+    def test_owned_dmbdb_is_included(self):
+        row = next(p for p in self.config["projects"] if p["repository"] == "I-am-PUID-0/dmbdb")
         self.assertTrue(row["include_in_metrics"])
-        self.assertEqual(row["role"], "Primary developer")
+        self.assertEqual(row["role"], "Owner and primary developer")
 
     def test_registry_and_safe_output_slug(self):
         for change in ({"repository": "../private"}, {"slug": "../../token"}):
@@ -86,8 +86,8 @@ class OutputTests(unittest.TestCase):
         config = load_config(ROOT / "config.yaml")
         config["profile"]["username"] = "example"
         portfolio = {"schema_version": 1, "owner": "example", "available": True, "stale": False,
-                     "expected_repositories": ["example/public", "nicocapalbo/dmbdb"],
-                     "missing_repositories": ["nicocapalbo/dmbdb"],
+                     "expected_repositories": ["example/public", "I-am-PUID-0/dmbdb"],
+                     "missing_repositories": ["I-am-PUID-0/dmbdb"],
                      "repositories": [{"repository": "example/public", "public": True, "stars": 12, "forks": 2}],
                      "snapshots": [{"date": "2026-12-17", "members": ["example/public"],
                                     "repositories": {"example/public": {"stars": 12, "forks": 2}}}]}

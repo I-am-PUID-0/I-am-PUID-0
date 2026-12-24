@@ -21,10 +21,10 @@ projects:
     docker_repository: iampuid0/dumb
     website: https://dumbarr.com/
     include_in_metrics: true
-  - repository: nicocapalbo/dmbdb
+  - repository: I-am-PUID-0/dmbdb
     display_name: dmbdb
     slug: dmbdb
-    role: Primary developer
+    role: Owner and primary developer
     description: The DUMB frontend. Configure services, inspect logs, and operate the stack from one interface.
     featured: true
     build_workflow: ci.yml

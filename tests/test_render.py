@@ -51,6 +51,12 @@ class RenderTests(unittest.TestCase):
         self.assertEqual(self.outputs(),self.outputs())
         self.assertFalse(self.root.exists())
 
+    def test_primary_developer_owns_repository(self):
+        self.config["profile"]["username"] = "Other"
+        readme = self.outputs()["README.md"]
+        self.assertIn("https://github.com/other/dashboard", readme)
+        self.assertNotIn("Owned by other", readme)
+
     def test_links_and_attribution_outside_images(self):
         readme=self.outputs()["README.md"]
         self.assertIn("Owned by other",readme)

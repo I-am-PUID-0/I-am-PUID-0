@@ -465,7 +465,8 @@ def render(config: dict, projects_doc: dict, contributions_doc: dict, history_do
             links.append(link("Upstream",upstream if str(upstream).startswith("https://") else f"https://github.com/{upstream}"))
         if item.get("role")=="primary_developer" or "primary developer" in str(item.get("role","")).lower():
             owner=repo.split("/")[0]
-            links.append(link("Owned by "+owner,"https://github.com/"+owner))
+            if owner.casefold() != profile.get("username", "").casefold():
+                links.append(link("Owned by "+owner,"https://github.com/"+owner))
         cards.append(" · ".join(l for l in links if l))
         if item.get("attribution"):
             cards.append(clean(item["attribution"],220))

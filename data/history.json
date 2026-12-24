@@ -1401,6 +1401,45 @@
         }
       ]
     },
+    "I-am-PUID-0/dmbdb": {
+      "collected_at": "2026-12-16T22:30:15+00:00",
+      "complete": true,
+      "method": "Timestamps of currently retained stargazers; excludes unstars. Not historical net totals.",
+      "points": [
+        {
+          "date": "2026-01-06",
+          "stars": 3
+        },
+        {
+          "date": "2026-02-02",
+          "stars": 4
+        },
+        {
+          "date": "2026-02-03",
+          "stars": 5
+        },
+        {
+          "date": "2026-05-30",
+          "stars": 6
+        },
+        {
+          "date": "2026-06-03",
+          "stars": 7
+        },
+        {
+          "date": "2026-07-24",
+          "stars": 8
+        },
+        {
+          "date": "2026-09-10",
+          "stars": 9
+        },
+        {
+          "date": "2026-09-23",
+          "stars": 10
+        }
+      ]
+    },
     "I-am-PUID-0/pd_zurg": {
       "collected_at": "2026-12-16T22:30:15+00:00",
       "complete": true,
@@ -1513,45 +1552,6 @@
           "stars": 9
         }
       ]
-    },
-    "nicocapalbo/dmbdb": {
-      "collected_at": "2026-12-16T22:30:15+00:00",
-      "complete": true,
-      "method": "Timestamps of currently retained stargazers; excludes unstars. Not historical net totals.",
-      "points": [
-        {
-          "date": "2026-01-06",
-          "stars": 3
-        },
-        {
-          "date": "2026-02-02",
-          "stars": 4
-        },
-        {
-          "date": "2026-02-03",
-          "stars": 5
-        },
-        {
-          "date": "2026-05-30",
-          "stars": 6
-        },
-        {
-          "date": "2026-06-03",
-          "stars": 7
-        },
-        {
-          "date": "2026-07-24",
-          "stars": 8
-        },
-        {
-          "date": "2026-09-10",
-          "stars": 9
-        },
-        {
-          "date": "2026-09-23",
-          "stars": 10
-        }
-      ]
     }
   },
   "schema_version": 1,
@@ -1580,6 +1580,13 @@
           "release_count": 17,
           "stars": 104
         },
+        "I-am-PUID-0/dmbdb": {
+          "contributor_count": 3,
+          "docker_pulls": null,
+          "forks": 3,
+          "release_count": 125,
+          "stars": 10
+        },
         "I-am-PUID-0/pd_zurg": {
           "contributor_count": 2,
           "docker_pulls": null,
@@ -1600,13 +1607,6 @@
           "forks": 1,
           "release_count": 39,
           "stars": 9
-        },
-        "nicocapalbo/dmbdb": {
-          "contributor_count": 3,
-          "docker_pulls": null,
-          "forks": 3,
-          "release_count": 125,
-          "stars": 10
         }
       }
     },
@@ -1634,6 +1634,13 @@
           "release_count": 17,
           "stars": 104
         },
+        "I-am-PUID-0/dmbdb": {
+          "contributor_count": 3,
+          "docker_pulls": null,
+          "forks": 3,
+          "release_count": 125,
+          "stars": 10
+        },
         "I-am-PUID-0/pd_zurg": {
           "contributor_count": 2,
           "docker_pulls": null,
@@ -1654,13 +1661,6 @@
           "forks": 1,
           "release_count": 39,
           "stars": 9
-        },
-        "nicocapalbo/dmbdb": {
-          "contributor_count": 3,
-          "docker_pulls": null,
-          "forks": 3,
-          "release_count": 125,
-          "stars": 10
         }
       }
     },
@@ -1688,6 +1688,13 @@
           "release_count": 17,
           "stars": 104
         },
+        "I-am-PUID-0/dmbdb": {
+          "contributor_count": 3,
+          "docker_pulls": null,
+          "forks": 3,
+          "release_count": 125,
+          "stars": 10
+        },
         "I-am-PUID-0/pd_zurg": {
           "contributor_count": 2,
           "docker_pulls": null,
@@ -1708,13 +1715,6 @@
           "forks": 1,
           "release_count": 39,
           "stars": 9
-        },
-        "nicocapalbo/dmbdb": {
-          "contributor_count": 3,
-          "docker_pulls": null,
-          "forks": 3,
-          "release_count": 125,
-          "stars": 10
         }
       }
     },
@@ -1742,6 +1742,13 @@
           "release_count": 17,
           "stars": 104
         },
+        "I-am-PUID-0/dmbdb": {
+          "contributor_count": 3,
+          "docker_pulls": null,
+          "forks": 4,
+          "release_count": 125,
+          "stars": 10
+        },
         "I-am-PUID-0/pd_zurg": {
           "contributor_count": 2,
           "docker_pulls": null,
@@ -1762,13 +1769,6 @@
           "forks": 1,
           "release_count": 39,
           "stars": 9
-        },
-        "nicocapalbo/dmbdb": {
-          "contributor_count": 3,
-          "docker_pulls": null,
-          "forks": 4,
-          "release_count": 125,
-          "stars": 10
         }
       }
     },
@@ -1796,6 +1796,13 @@
           "release_count": 17,
           "stars": 104
         },
+        "I-am-PUID-0/dmbdb": {
+          "contributor_count": 3,
+          "docker_pulls": null,
+          "forks": 4,
+          "release_count": 125,
+          "stars": 10
+        },
         "I-am-PUID-0/pd_zurg": {
           "contributor_count": 2,
           "docker_pulls": null,
@@ -1816,13 +1823,6 @@
           "forks": 1,
           "release_count": 39,
           "stars": 9
-        },
-        "nicocapalbo/dmbdb": {
-          "contributor_count": 3,
-          "docker_pulls": null,
-          "forks": 4,
-          "release_count": 125,
-          "stars": 10
         }
       }
     },
@@ -1850,6 +1850,13 @@
           "release_count": 17,
           "stars": 104
         },
+        "I-am-PUID-0/dmbdb": {
+          "contributor_count": 3,
+          "docker_pulls": null,
+          "forks": 4,
+          "release_count": 125,
+          "stars": 10
+        },
         "I-am-PUID-0/pd_zurg": {
           "contributor_count": 2,
           "docker_pulls": null,
@@ -1870,13 +1877,6 @@
           "forks": 1,
           "release_count": 39,
           "stars": 9
-        },
-        "nicocapalbo/dmbdb": {
-          "contributor_count": 3,
-          "docker_pulls": null,
-          "forks": 4,
-          "release_count": 125,
-          "stars": 10
         }
       }
     },
@@ -1904,6 +1904,13 @@
           "release_count": 17,
           "stars": 104
         },
+        "I-am-PUID-0/dmbdb": {
+          "contributor_count": 3,
+          "docker_pulls": null,
+          "forks": 4,
+          "release_count": 125,
+          "stars": 10
+        },
         "I-am-PUID-0/pd_zurg": {
           "contributor_count": 2,
           "docker_pulls": null,
@@ -1924,13 +1931,6 @@
           "forks": 1,
           "release_count": 39,
           "stars": 9
-        },
-        "nicocapalbo/dmbdb": {
-          "contributor_count": 3,
-          "docker_pulls": null,
-          "forks": 4,
-          "release_count": 125,
-          "stars": 10
         }
       }
     },
@@ -1958,6 +1958,13 @@
           "release_count": 17,
           "stars": 104
         },
+        "I-am-PUID-0/dmbdb": {
+          "contributor_count": 3,
+          "docker_pulls": null,
+          "forks": 4,
+          "release_count": 125,
+          "stars": 10
+        },
         "I-am-PUID-0/pd_zurg": {
           "contributor_count": 2,
           "docker_pulls": null,
@@ -1978,13 +1985,6 @@
           "forks": 1,
           "release_count": 39,
           "stars": 9
-        },
-        "nicocapalbo/dmbdb": {
-          "contributor_count": 3,
-          "docker_pulls": null,
-          "forks": 4,
-          "release_count": 125,
-          "stars": 10
         }
       }
     },
@@ -2012,6 +2012,13 @@
           "release_count": 17,
           "stars": 104
         },
+        "I-am-PUID-0/dmbdb": {
+          "contributor_count": 3,
+          "docker_pulls": null,
+          "forks": 4,
+          "release_count": 125,
+          "stars": 10
+        },
         "I-am-PUID-0/pd_zurg": {
           "contributor_count": 2,
           "docker_pulls": null,
@@ -2032,13 +2039,6 @@
           "forks": 1,
           "release_count": 39,
           "stars": 9
-        },
-        "nicocapalbo/dmbdb": {
-          "contributor_count": 3,
-          "docker_pulls": null,
-          "forks": 4,
-          "release_count": 125,
-          "stars": 10
         }
       }
     }

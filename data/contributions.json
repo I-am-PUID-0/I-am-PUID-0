@@ -1474,8 +1474,8 @@
       "I-am-PUID-0/DMB": 1,
       "I-am-PUID-0/DUMB": 927,
       "I-am-PUID-0/NeutArr": 119,
-      "I-am-PUID-0/pd_zurg": 1,
-      "nicocapalbo/dmbdb": 250
+      "I-am-PUID-0/dmbdb": 250,
+      "I-am-PUID-0/pd_zurg": 1
     },
     "private_repositories_excluded": true,
     "profile_commits_excluded": true

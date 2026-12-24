@@ -51,10 +51,10 @@ Most of my projects revolve around self-hosting, automation, infrastructure, and
   <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/light/project-dmbdb-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-dmbdb.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/project-dmbdb.svg">
-  <img src="assets/dark/project-dmbdb.svg" alt="dmbdb — Primary developer" width="100%">
+  <img src="assets/dark/project-dmbdb.svg" alt="dmbdb — Owner and primary developer" width="100%">
 </picture>
 
-[Repository](https://github.com/nicocapalbo/dmbdb) · [Releases](https://github.com/nicocapalbo/dmbdb/releases) · [Documentation](https://dumbarr.com/frontend/) · [Last completed CI](https://github.com/nicocapalbo/dmbdb/actions/runs/48983826719) · [Owned by nicocapalbo](https://github.com/nicocapalbo)
+[Repository](https://github.com/I-am-PUID-0/dmbdb) · [Releases](https://github.com/I-am-PUID-0/dmbdb/releases) · [Documentation](https://dumbarr.com/frontend/) · [Last completed CI](https://github.com/I-am-PUID-0/dmbdb/actions/runs/48983826719)
 
 <picture>
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/dark/project-neutarr-mobile.svg">
@@ -85,9 +85,9 @@ Maintained fork of Janhouse/traefik-proxy-admin.
 | Project | Release | Date | Channel |
 | :-- | :-- | :-- | :-- |
 | DUMB | [2.26.0](https://github.com/I-am-PUID-0/DUMB/releases/tag/2.26.0) | 2026-12-12 | Stable |
-| dmbdb | [v1.93.0](https://github.com/nicocapalbo/dmbdb/releases/tag/v1.93.0) | 2026-12-12 | Stable |
+| dmbdb | [v1.93.0](https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.93.0) | 2026-12-12 | Stable |
 | DUMB | [2.25.0](https://github.com/I-am-PUID-0/DUMB/releases/tag/2.25.0) | 2026-12-01 | Stable |
-| dmbdb | [v1.92.1](https://github.com/nicocapalbo/dmbdb/releases/tag/v1.92.1) | 2026-12-01 | Stable |
+| dmbdb | [v1.92.1](https://github.com/I-am-PUID-0/dmbdb/releases/tag/v1.92.1) | 2026-12-01 | Stable |
 | DUMB | [2.24.0](https://github.com/I-am-PUID-0/DUMB/releases/tag/2.24.0) | 2026-12-01 | Stable |
 
 ## Development activity
