@@ -17,7 +17,7 @@
       "complete": true,
       "covered": 33,
       "expected": 33,
-      "stale": 33
+      "stale": 0
     },
     "releases_30d": {
       "complete": true,
@@ -35,7 +35,7 @@
       "complete": true,
       "covered": 33,
       "expected": 33,
-      "stale": 33
+      "stale": 0
     },
     "unique_contributors": {
       "complete": true,
@@ -60,10 +60,10 @@
     },
     "7": {
       "contributor_count": 2,
-      "docker_pulls": 16986,
-      "forks": null,
+      "docker_pulls": 17548,
+      "forks": 1,
       "release_count": 0,
-      "stars": null
+      "stars": 3
     },
     "90": {
       "contributor_count": null,
@@ -73,10 +73,10 @@
       "stars": null
     }
   },
-  "docker_pulls": 455118,
+  "docker_pulls": 455680,
   "forks": 88,
   "portfolio_scope": "public_owned_plus_configured",
-  "public_commits": 2002,
+  "public_commits": 2003,
   "releases_30d": 8,
   "repository_count": 33,
   "schema_version": 1,
@@ -413,5 +413,5 @@
   },
   "stars": 1295,
   "unique_contributors": 16,
-  "updated_at": "2026-12-24T12:25:21+00:00"
+  "updated_at": "2026-12-24T18:22:11+00:00"
 }
