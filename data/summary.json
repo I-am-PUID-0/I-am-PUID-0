@@ -60,10 +60,10 @@
     },
     "7": {
       "contributor_count": 2,
-      "docker_pulls": 17548,
+      "docker_pulls": 15617,
       "forks": 1,
       "release_count": 0,
-      "stars": 3
+      "stars": 4
     },
     "90": {
       "contributor_count": null,
@@ -73,10 +73,10 @@
       "stars": null
     }
   },
-  "docker_pulls": 455680,
+  "docker_pulls": 456279,
   "forks": 88,
   "portfolio_scope": "public_owned_plus_configured",
-  "public_commits": 2003,
+  "public_commits": 2000,
   "releases_30d": 8,
   "repository_count": 33,
   "schema_version": 1,
@@ -126,6 +126,11 @@
         "date": "2026-12-24",
         "source": "snapshot",
         "stars": 302
+      },
+      {
+        "date": "2026-12-25",
+        "source": "snapshot",
+        "stars": 302
       }
     ],
     "I-am-PUID-0/DUMB": [
@@ -171,6 +176,11 @@
       },
       {
         "date": "2026-12-24",
+        "source": "snapshot",
+        "stars": 534
+      },
+      {
+        "date": "2026-12-25",
         "source": "snapshot",
         "stars": 534
       }
@@ -220,6 +230,11 @@
         "date": "2026-12-24",
         "source": "snapshot",
         "stars": 104
+      },
+      {
+        "date": "2026-12-25",
+        "source": "snapshot",
+        "stars": 104
       }
     ],
     "I-am-PUID-0/dmbdb": [
@@ -265,6 +280,11 @@
       },
       {
         "date": "2026-12-24",
+        "source": "snapshot",
+        "stars": 10
+      },
+      {
+        "date": "2026-12-25",
         "source": "snapshot",
         "stars": 10
       }
@@ -314,6 +334,11 @@
         "date": "2026-12-24",
         "source": "snapshot",
         "stars": 244
+      },
+      {
+        "date": "2026-12-25",
+        "source": "snapshot",
+        "stars": 244
       }
     ],
     "I-am-PUID-0/pdrcrd": [
@@ -359,6 +384,11 @@
       },
       {
         "date": "2026-12-24",
+        "source": "snapshot",
+        "stars": 90
+      },
+      {
+        "date": "2026-12-25",
         "source": "snapshot",
         "stars": 90
       }
@@ -408,10 +438,15 @@
         "date": "2026-12-24",
         "source": "snapshot",
         "stars": 9
+      },
+      {
+        "date": "2026-12-25",
+        "source": "snapshot",
+        "stars": 9
       }
     ]
   },
   "stars": 1295,
   "unique_contributors": 16,
-  "updated_at": "2026-12-24T18:22:11+00:00"
+  "updated_at": "2026-12-25T00:37:31+00:00"
 }
