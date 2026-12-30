@@ -60,10 +60,10 @@
     },
     "7": {
       "contributor_count": 1,
-      "docker_pulls": 16879,
+      "docker_pulls": 17389,
       "forks": 1,
       "release_count": 0,
-      "stars": 8
+      "stars": 6
     },
     "90": {
       "contributor_count": null,
@@ -73,10 +73,10 @@
       "stars": null
     }
   },
-  "docker_pulls": 470087,
+  "docker_pulls": 470597,
   "forks": 89,
   "portfolio_scope": "public_owned_plus_configured",
-  "public_commits": 2246,
+  "public_commits": 2256,
   "releases_30d": 8,
   "repository_count": 33,
   "schema_version": 1,
@@ -155,7 +155,7 @@
       {
         "date": "2026-12-30",
         "source": "snapshot",
-        "stars": 302
+        "stars": 301
       }
     ],
     "I-am-PUID-0/DUMB": [
@@ -232,7 +232,7 @@
       {
         "date": "2026-12-30",
         "source": "snapshot",
-        "stars": 539
+        "stars": 538
       }
     ],
     "I-am-PUID-0/NeutArr": [
@@ -621,7 +621,7 @@
       }
     ]
   },
-  "stars": 1302,
+  "stars": 1300,
   "unique_contributors": 16,
-  "updated_at": "2026-12-30T06:29:17+00:00"
+  "updated_at": "2026-12-30T12:25:43+00:00"
 }

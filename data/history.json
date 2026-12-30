@@ -2320,18 +2320,18 @@
           "docker_pulls": null,
           "forks": 16,
           "release_count": 74,
-          "stars": 302
+          "stars": 301
         },
         "I-am-PUID-0/DUMB": {
           "contributor_count": 7,
-          "docker_pulls": 209402,
+          "docker_pulls": 209536,
           "forks": 34,
           "release_count": 56,
-          "stars": 539
+          "stars": 538
         },
         "I-am-PUID-0/NeutArr": {
           "contributor_count": 2,
-          "docker_pulls": 251682,
+          "docker_pulls": 252058,
           "forks": 5,
           "release_count": 17,
           "stars": 105
