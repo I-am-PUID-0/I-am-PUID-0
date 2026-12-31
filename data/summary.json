@@ -60,7 +60,7 @@
     },
     "7": {
       "contributor_count": 0,
-      "docker_pulls": 17376,
+      "docker_pulls": 18053,
       "forks": 1,
       "release_count": 0,
       "stars": 5
@@ -73,10 +73,10 @@
       "stars": null
     }
   },
-  "docker_pulls": 473056,
+  "docker_pulls": 473733,
   "forks": 89,
   "portfolio_scope": "public_owned_plus_configured",
-  "public_commits": 2289,
+  "public_commits": 2301,
   "releases_30d": 4,
   "repository_count": 33,
   "schema_version": 1,
@@ -658,5 +658,5 @@
   },
   "stars": 1300,
   "unique_contributors": 16,
-  "updated_at": "2026-12-31T12:25:19+00:00"
+  "updated_at": "2026-12-31T18:21:56+00:00"
 }
