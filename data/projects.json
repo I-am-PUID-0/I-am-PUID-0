@@ -1,16 +1,16 @@
 {
   "projects": [
     {
-      "activity_30d": 168,
+      "activity_30d": 169,
       "archived": false,
       "build": {
         "branch": "dev",
-        "commit": "e059feeea4b6b610e4ff4484d3b4e66a16f1c54b",
+        "commit": "694597da408a7dc0639a068ba67560fa0260ca96",
         "name": "CI",
         "scope": "Configured CI workflow",
         "status": "success",
-        "updated_at": "2026-12-31T00:20:10Z",
-        "url": "https://github.com/I-am-PUID-0/DUMB/actions/runs/52868219045"
+        "updated_at": "2026-12-31T07:59:00Z",
+        "url": "https://github.com/I-am-PUID-0/DUMB/actions/runs/52926438878"
       },
       "contributor_count": 7,
       "contributors": [
@@ -23,7 +23,7 @@
         "n8-dev"
       ],
       "description": "Distributed Unlimited Media Bridge (DUMB) is an All-In-One (AIO) Docker image for building and operating a complete automated media stack from one container.",
-      "docker_pulls": 210155,
+      "docker_pulls": 210341,
       "forks": 34,
       "language": "Python",
       "public": true,
@@ -425,38 +425,38 @@
       "sources": {
         "docker": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "github": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metadata": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metrics": {
           "activity_30d": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "build": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "contributors": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "releases": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           }
         }
@@ -1000,19 +1000,19 @@
         ]
       },
       "stars": 538,
-      "updated_at": "2026-12-31T06:30:17+00:00"
+      "updated_at": "2026-12-31T12:25:19+00:00"
     },
     {
-      "activity_30d": 109,
+      "activity_30d": 110,
       "archived": false,
       "build": {
         "branch": "dev",
-        "commit": "b9aeb9393bfb289face6c325af517ba4f7c99a3d",
+        "commit": "76c5ea8461394ffff718493165d3ed4b15cb8f24",
         "name": "CI",
         "scope": "Configured CI workflow",
         "status": "success",
-        "updated_at": "2026-12-30T23:09:08Z",
-        "url": "https://github.com/I-am-PUID-0/dmbdb/actions/runs/52856285821"
+        "updated_at": "2026-12-31T11:10:14Z",
+        "url": "https://github.com/I-am-PUID-0/dmbdb/actions/runs/52951258629"
       },
       "contributor_count": 4,
       "contributors": [
@@ -1907,33 +1907,33 @@
       "sources": {
         "github": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metadata": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metrics": {
           "activity_30d": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "build": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "contributors": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "releases": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           }
         }
@@ -1955,7 +1955,7 @@
         ]
       },
       "stars": 10,
-      "updated_at": "2026-12-31T06:30:17+00:00"
+      "updated_at": "2026-12-31T12:25:19+00:00"
     },
     {
       "activity_30d": 0,
@@ -1975,7 +1975,7 @@
         "job-bot-ai"
       ],
       "description": "Automated missing media hunter and quality upgrader for *arr apps.",
-      "docker_pulls": 253302,
+      "docker_pulls": 253711,
       "forks": 5,
       "language": "Python",
       "public": true,
@@ -2104,38 +2104,38 @@
       "sources": {
         "docker": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "github": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metadata": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metrics": {
           "activity_30d": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "build": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "contributors": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "releases": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           }
         }
@@ -2251,7 +2251,7 @@
         ]
       },
       "stars": 105,
-      "updated_at": "2026-12-31T06:30:17+00:00"
+      "updated_at": "2026-12-31T12:25:19+00:00"
     },
     {
       "activity_30d": 0,
@@ -2554,38 +2554,38 @@
       "sources": {
         "docker": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "github": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metadata": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metrics": {
           "activity_30d": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "build": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "contributors": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "releases": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           }
         }
@@ -2606,7 +2606,7 @@
         ]
       },
       "stars": 9,
-      "updated_at": "2026-12-31T06:30:17+00:00"
+      "updated_at": "2026-12-31T12:25:19+00:00"
     },
     {
       "activity_30d": null,
@@ -2627,28 +2627,28 @@
       "sources": {
         "github": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metadata": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metrics": {
           "build": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "contributors": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "releases": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           }
         }
@@ -2750,7 +2750,7 @@
         ]
       },
       "stars": 90,
-      "updated_at": "2026-12-31T06:30:17+00:00"
+      "updated_at": "2026-12-31T12:25:19+00:00"
     },
     {
       "activity_30d": null,
@@ -2926,28 +2926,28 @@
       "sources": {
         "github": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metadata": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metrics": {
           "build": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "contributors": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "releases": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           }
         }
@@ -3203,7 +3203,7 @@
         ]
       },
       "stars": 244,
-      "updated_at": "2026-12-31T06:30:17+00:00"
+      "updated_at": "2026-12-31T12:25:19+00:00"
     },
     {
       "activity_30d": null,
@@ -3747,28 +3747,28 @@
       "sources": {
         "github": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metadata": {
           "error": null,
-          "fetched_at": "2026-12-31T06:30:17+00:00",
+          "fetched_at": "2026-12-31T12:25:19+00:00",
           "stale": false
         },
         "metrics": {
           "build": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "contributors": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           },
           "releases": {
             "error": null,
-            "fetched_at": "2026-12-31T06:30:17+00:00",
+            "fetched_at": "2026-12-31T12:25:19+00:00",
             "stale": false
           }
         }
@@ -4081,9 +4081,9 @@
         ]
       },
       "stars": 301,
-      "updated_at": "2026-12-31T06:30:17+00:00"
+      "updated_at": "2026-12-31T12:25:19+00:00"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-31T06:30:17+00:00"
+  "updated_at": "2026-12-31T12:25:19+00:00"
 }
