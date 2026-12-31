@@ -2378,14 +2378,14 @@
         },
         "I-am-PUID-0/DUMB": {
           "contributor_count": 7,
-          "docker_pulls": 210002,
+          "docker_pulls": 210155,
           "forks": 34,
           "release_count": 56,
           "stars": 538
         },
         "I-am-PUID-0/NeutArr": {
           "contributor_count": 2,
-          "docker_pulls": 252865,
+          "docker_pulls": 253302,
           "forks": 5,
           "release_count": 17,
           "stars": 105
@@ -2413,7 +2413,7 @@
         },
         "I-am-PUID-0/traefik-proxy-admin": {
           "contributor_count": 2,
-          "docker_pulls": 9003,
+          "docker_pulls": 9004,
           "forks": 1,
           "release_count": 39,
           "stars": 9
