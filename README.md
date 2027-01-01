@@ -34,7 +34,7 @@ Most of my projects revolve around self-hosting, automation, infrastructure, and
   <img src="assets/dark/project-dumb.svg" alt="DUMB — Creator and maintainer" width="100%">
 </picture>
 
-[Repository](https://github.com/I-am-PUID-0/DUMB) · [Releases](https://github.com/I-am-PUID-0/DUMB/releases) · [Documentation](https://dumbarr.com/) · [Docker Hub](https://hub.docker.com/r/iampuid0/dumb) · [Last completed CI](https://github.com/I-am-PUID-0/DUMB/actions/runs/53003244647)
+[Repository](https://github.com/I-am-PUID-0/DUMB) · [Releases](https://github.com/I-am-PUID-0/DUMB/releases) · [Documentation](https://dumbarr.com/) · [Docker Hub](https://hub.docker.com/r/iampuid0/dumb) · [Last completed CI](https://github.com/I-am-PUID-0/DUMB/actions/runs/53090149842)
 
 <details>
 <summary>Inside DUMB — dashboard preview</summary>
@@ -130,4 +130,4 @@ Please consider supporting the upstream developers whose projects make much of t
   <img src="assets/dark/footer.svg" alt="System online. Automation enabled. Resistance bypassed." width="100%">
 </picture>
 
-Updated **2027-01-01 00:41 UTC** · [How this profile works](docs/architecture.md)
+Updated **2027-01-01 06:29 UTC** · [How this profile works](docs/architecture.md)
