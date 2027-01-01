@@ -60,10 +60,10 @@
     },
     "7": {
       "contributor_count": 0,
-      "docker_pulls": 18053,
+      "docker_pulls": 16225,
       "forks": 1,
       "release_count": 0,
-      "stars": 5
+      "stars": -1
     },
     "90": {
       "contributor_count": null,
@@ -73,11 +73,11 @@
       "stars": null
     }
   },
-  "docker_pulls": 473733,
+  "docker_pulls": 474289,
   "forks": 89,
   "portfolio_scope": "public_owned_plus_configured",
-  "public_commits": 2301,
-  "releases_30d": 4,
+  "public_commits": 2300,
+  "releases_30d": 2,
   "repository_count": 33,
   "schema_version": 1,
   "star_sparklines": {
@@ -159,6 +159,11 @@
       },
       {
         "date": "2026-12-31",
+        "source": "snapshot",
+        "stars": 301
+      },
+      {
+        "date": "2027-01-01",
         "source": "snapshot",
         "stars": 301
       }
@@ -243,6 +248,11 @@
         "date": "2026-12-31",
         "source": "snapshot",
         "stars": 538
+      },
+      {
+        "date": "2027-01-01",
+        "source": "snapshot",
+        "stars": 538
       }
     ],
     "I-am-PUID-0/NeutArr": [
@@ -323,6 +333,11 @@
       },
       {
         "date": "2026-12-31",
+        "source": "snapshot",
+        "stars": 105
+      },
+      {
+        "date": "2027-01-01",
         "source": "snapshot",
         "stars": 105
       }
@@ -407,6 +422,11 @@
         "date": "2026-12-31",
         "source": "snapshot",
         "stars": 10
+      },
+      {
+        "date": "2027-01-01",
+        "source": "snapshot",
+        "stars": 10
       }
     ],
     "I-am-PUID-0/pd_zurg": [
@@ -487,6 +507,11 @@
       },
       {
         "date": "2026-12-31",
+        "source": "snapshot",
+        "stars": 244
+      },
+      {
+        "date": "2027-01-01",
         "source": "snapshot",
         "stars": 244
       }
@@ -571,6 +596,11 @@
         "date": "2026-12-31",
         "source": "snapshot",
         "stars": 90
+      },
+      {
+        "date": "2027-01-01",
+        "source": "snapshot",
+        "stars": 90
       }
     ],
     "I-am-PUID-0/traefik-proxy-admin": [
@@ -653,10 +683,15 @@
         "date": "2026-12-31",
         "source": "snapshot",
         "stars": 9
+      },
+      {
+        "date": "2027-01-01",
+        "source": "snapshot",
+        "stars": 9
       }
     ]
   },
   "stars": 1300,
   "unique_contributors": 16,
-  "updated_at": "2026-12-31T18:21:56+00:00"
+  "updated_at": "2027-01-01T00:41:04+00:00"
 }
