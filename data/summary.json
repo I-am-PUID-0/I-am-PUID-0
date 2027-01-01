@@ -60,10 +60,10 @@
     },
     "7": {
       "contributor_count": 0,
-      "docker_pulls": 17367,
+      "docker_pulls": 17946,
       "forks": 1,
       "release_count": 0,
-      "stars": -1
+      "stars": 0
     },
     "90": {
       "contributor_count": null,
@@ -73,7 +73,7 @@
       "stars": null
     }
   },
-  "docker_pulls": 475431,
+  "docker_pulls": 476010,
   "forks": 89,
   "portfolio_scope": "public_owned_plus_configured",
   "public_commits": 2306,
@@ -252,7 +252,7 @@
       {
         "date": "2027-01-01",
         "source": "snapshot",
-        "stars": 538
+        "stars": 539
       }
     ],
     "I-am-PUID-0/NeutArr": [
@@ -691,7 +691,7 @@
       }
     ]
   },
-  "stars": 1300,
+  "stars": 1301,
   "unique_contributors": 16,
-  "updated_at": "2027-01-01T12:25:02+00:00"
+  "updated_at": "2027-01-01T18:21:44+00:00"
 }
